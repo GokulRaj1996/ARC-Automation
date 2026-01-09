@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test thread-count="5" name="UPM_Sanity_IOS">
+		<classes>
+			<class name="Tests.IOS.UPM.Regression.IOS_UPM_6539_6547_6561_6587_6566_6582_6576_ARB_Saudi_onboarding_End_to_End_flow">
+				<parameter name="loginname" value="None"/>
+				<parameter name="password" value="None"/>
+				<parameter name="executionDevie" value="IOS"/>
+				<parameter name="newLogin" value="Yes"/>
+			</class>
+			<class name="Tests.IOS.UPM.Regression.IOS_UPM_6541_6549_ARB_NonSaudi_onboarding_End_to_End_flow">
+				<parameter name="loginname" value="None"/>
+				<parameter name="password" value="None"/>
+				<parameter name="executionDevie" value="IOS"/>
+				<parameter name="newLogin" value="Yes"/>
+			</class>
+			<class name="Tests.IOS.UPM.Regression.IOS_UPM_6543_6551_6563_6589_6569_6584_6578_NonARB_NonSaudi_Onboarding_E2E">
+				<parameter name="loginname" value="None"/>
+				<parameter name="password" value="None"/>
+				<parameter name="executionDevie" value="IOS"/>
+				<parameter name="newLogin" value="Yes"/>
+			</class>
+			<class name="Tests.IOS.UPM.Regression.IOS_UPM_6545_ARB_Saudi_Minor_Onboarding_E2E">
+				<parameter name="loginname" value="None"/>
+				<parameter name="password" value="None"/>
+				<parameter name="executionDevie" value="IOS"/>
+				<parameter name="newLogin" value="Yes"/>
+			</class>
+			<class name="Tests.IOS.UPM.Regression.IOS_UPM_7630_ARB_Continue_with_MobileNo_NotRegistered">
+				<parameter name="loginname" value="None"/>
+				<parameter name="password" value="None"/>
+				<parameter name="executionDevie" value="IOS"/>
+				<parameter name="newLogin" value="Yes"/>
+			</class>
+			<class name="Tests.IOS.UPM.Regression.IOS_UPM_7631_ARB_Change_To_The_Bank_MobileNo">
+				<parameter name="loginname" value="None"/>
+				<parameter name="password" value="None"/>
+				<parameter name="executionDevie" value="IOS"/>
+				<parameter name="newLogin" value="Yes"/>
+			</class>
+			<class name="Tests.IOS.UPM.Regression.IOS_UPM_7228_ARB_Change_Mobile_number">
+				<parameter name="loginname" value="None"/>
+				<parameter name="password"  value="None"/>
+				<parameter name="executionDevie" value="IOS"/>
+				<parameter name="newLogin" value="Yes"/>
+			</class>
+			<class name="Tests.IOS.UPM.Regression.IOS_UPM_7231_ARB_UpdateKYC">
+				<parameter name="loginname" value="None"/>
+				<parameter name="password" value="None"/>
+				<parameter name="executionDevie" value="IOS"/>
+				<parameter name="newLogin" value="Yes"/>
+			</class>
+			<class name="Tests.IOS.UPM.Regression.IOS_UPM_7233_NonARB_UpdateKYC">
+				<parameter name="loginname" value="None"/>
+				<parameter name="password" value="None"/>
+				<parameter name="executionDevie" value="IOS"/>
+				<parameter name="newLogin" value="Yes"/>
+			</class>
+		</classes>
+	</test>
+	<test name="Family Onboarding">
+		<classes>
+			<class name="Tests.IOS.UPM.Regression.IOS_UPM_ARCD_19957_19916_ARB_GetFamilyMembersList">
+				<parameter name="loginname" value="none"/>
+				<parameter name="password" value="none"/>
+				<parameter name="executionDevie" value="IOS"/>
+				<parameter name="newLogin" value="Yes"/>
+			</class>
+			<class name="Tests.IOS.UPM.Regression.IOS_UPM_ARCD_19894_CheckFamilyMemberDetails">
+				<parameter name="loginname" value="autot096"/>
+				<parameter name="password" value="Target@123"/>
+				<parameter name="executionDevie" value="IOS"/>
+				<parameter name="newLogin" value="Yes"/>
+			</class>
+			<class name="Tests.IOS.UPM.Regression.IOS_UPM_ARCD_19929_NonARB_CheckMinorOnBoarding">
+				<parameter name="loginname" value="autot046"/>
+				<parameter name="password" value="Target@123"/>
+				<parameter name="executionDevie" value="IOS"/>
+				<parameter name="newLogin" value="Yes"/>
+			</class>
+			<class name="Tests.IOS.UPM.Regression.IOS_UPM_ARCD_19987_CheckGuardianCannotPerformAnyAction">
+				<parameter name="loginname" value="autot605"/>
+				<parameter name="password" value="Target@123"/>
+				<parameter name="executionDevie" value="IOS"/>
+				<parameter name="newLogin" value="Yes"/>
+			</class>
+
+		</classes>
+	</test>
+</suite>

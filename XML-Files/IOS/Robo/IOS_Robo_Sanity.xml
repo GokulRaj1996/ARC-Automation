@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="IOS Pack_Robo">
+        <test thread-count="5" name="Robo_Sanity_IOS_Suit">
+
+        <classes>
+        <!-- <class name="Tests.IOS.ROBO.Sanity.IOS_Robo_ASA_6046_Investment_Amount_Discover">
+              <parameter name="loginname" value="robo09"/>
+              <parameter name="password" value="Ra123123"/>
+              <parameter name="executionDevie" value="IOS"/>
+              <parameter name="newLogin" value="Yes"/>
+          </class>
+          <class name="Tests.IOS.ROBO.Sanity.IOS_Robo_ASA_6095_Confirm_Investment_EndToEnd_Scenario_Discover">
+              <parameter name="loginname" value="robo09"/>
+              <parameter name="password" value="Ra123123"/>
+              <parameter name="executionDevie" value="IOS"/>
+              <parameter name="newLogin" value="Yes"/>
+          </class>
+          <class name="Tests.IOS.ROBO.Sanity.IOS_Robo_ASA_6265_AddMashorah_QuickAction_EndToEndScenario">
+                  <parameter name="loginname" value="robo09"/>
+              <parameter name="password" value="Ra123123"/>
+              <parameter name="executionDevie" value="IOS"/>
+              <parameter name="newLogin" value="Yes"/>
+          </class>
+          <class name="Tests.IOS.ROBO.Sanity.IOS_Robo_ASA_6094_COnfirm_Investment_EndToEnd_Scenario_SDK">
+              <parameter name="loginname" value="robo09"/>
+              <parameter name="password" value="Ra123123"/>
+              <parameter name="executionDevie" value="IOS"/>
+              <parameter name="newLogin" value="Yes"/>
+          </class>
+     <class name="Tests.IOS.ROBO.Sanity.IOS_Robo_ASA_6117_Investment_Withdraw_OTP">
+              <parameter name="loginname" value="robo09"/>
+              <parameter name="password" value="Ra123123"/>
+              <parameter name="executionDevie" value="IOS"/>
+              <parameter name="newLogin" value="Yes"/>
+          </class>-->
+         <class name="Tests.IOS.ROBO.Sanity.IOS_Robo_ASA_6505_SourceOfCash_EndToEndScenario_SDK">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Sanity.IOS_Robo_ASA_6504_SourceOfCash_EndToEnd_Scenario">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Sanity.IOS_Robo_ASA_17849_Validate_Virtual_Portfolio">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Sanity.IOS_Robo_ASAI_17848_ValidateDiscovery">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Sanity.IOS_Robo_ASA_17872_Create_DraftPortfolio_RiskProfile">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Sanity.IOS_Robo_ASA_14316_Confirm_Investment_Card_SDK">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.IOS.ROBO.Sanity.IOS_Robo_ASA_14283_Confirm_Investment_Card_Discover">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+</suite>

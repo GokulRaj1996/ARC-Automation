@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="WEB_Regression_Pack_Stable">
+
+    <test name="ASW-5090" enabled="true">
+        <classes>
+            <class name="Tests.Web.ARCD_46839.ARCD_46839_Web_Fund_Screener_Filters">
+                <parameter name="loginname" value="super512"/>
+                <parameter name="password" value="123123Aa"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+
+
+</suite>

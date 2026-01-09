@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="WEB_Regression_Pack_Stable">
+
+    <test name="Extra_cases" enabled="true">
+        <classes>
+<!--            <class name="Tests.Web.ASW_4857_SuperApp_Web_Reports">-->
+<!--                <parameter name="loginname" value="super507"/>-->
+<!--                <parameter name="password" value="Aa123123"/>-->
+<!--                <parameter name="executionDevie" value="Web"/>-->
+<!--                <parameter name="newLogin" value="Yes"/>-->
+<!--            </class>-->
+            <class name="Tests.Web.ASW_446_SuperApp_Web_ValidatePortfoliosPage">
+                <parameter name="loginname" value="super502"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+</suite>

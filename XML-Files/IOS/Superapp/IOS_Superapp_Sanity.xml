@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+    <test thread-count="5" name="LB_Cases">
+        <classes>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16309_Verify_Tradable_Rights_IOS">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16443_Request_New_Portfolio_IOS">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16841_Verify_Stock_Transfer_IOS">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16652_Generate_GainLoss_ReportIOS">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16671_Generate_OnLine_Statement_ReportIOS">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16673_Generate_OrderSearch_ReportIOS">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16823_Generate_Cash_Transfer_ReportIOS">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16410_Generate_Local_Transaction_ReportIOS">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16317_SaudiMarket_Buy_Market_order">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16335_SaudiMarket_Buy_Limit_Order">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16975_SaudiMarket_Orders_EditOrder">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16411_Saudi_Markets_Place_Sukuk_Buy_order_IOS_View">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17109_SaudiMarket_Sell_Market_order">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17111_SaudiMarket_Sell_Limit_order">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16414_SaudiMarket_Buy_FOK_Market_order">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17123_Saudi_Cancel_Order">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16396_LocalBrokerageFinancingTests">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17804_Saudi_Create_Alert">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17577_Saudi_Active_Alert">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17805_Saudi_Edit_Alert">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17806_Saudi_Delete_Alert">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17803_Functionality_ReachedTab">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+    <test thread-count="5" name="IB_CashTransfer_General_Cases">
+        <classes>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17409_Saudi_CashTransfer_ARB_To_LB">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17428_Cash_In_Transfer_ARBtoUSD">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17424_AM_Cash_Out_TransferUSD">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16985_CashTransfer_Internal_PortfolioToPortfolio">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16958_AM_FundOut">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17422_AM_CashTransferSAR">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17081_International_Verify_DiscoverPortfolio">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17083_International_Verify_HomePortfolio">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17088_International_View_Orders">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17099_Verify_DashBoard_Search">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17149_Verify_Orders_Functionality_Home">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17084_IB_Trade_Buy_LimitOrder">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17080_IB_Trade_Buy_MarketOrder">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17622_IB_Trade_Sell_MarketOrder">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17624_IB_Trade_Sell_LimitOrder">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16389_Reset_password">
+                <parameter name="password" value="None"/>
+                <parameter name="loginname" value="None"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16378_Verify_Action_Menu_IOS">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17809_MessageCenter_CheckNotificationTab">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16423_Ehsan_Quick_Donation_from_SuperApp_Check_the_Ehsan_Donation_Confirmation">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16384_Edit_Personal_InfoIOS">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17816_Markets_Navigation">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16403_Saudi_Markets_Check_If_the_user_saves_a_preferred_portfolio_IOS_view">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_17811_Lite_Mode_View_Toggle_Button">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Qwe1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+    <test thread-count="5" name="AM_Cases">
+        <classes>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16654_Invest_Update_Suitability">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16398_IF_Sell_Verify_TextBox_OtherSellReason">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16303_Verify_ReInvest_Toggle_ButtonIOS">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16664_Invest_Create_SAR_Portfolio">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16865_InvestFunds_Verify_SwitchFund">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16905_InvestFunds_Verify_Subscribe_HighRiskFund">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16311_Invest_Cancel_Orders">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16977_InvestFunds_Verify_Subscribe_LowRiskFund">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16903_IF_Sell_Partial">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16447_IF_Sell_Full">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16848_InvestFunds_Verify_ManageAutoSubFunction">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Sanity.IOS_ASA_16850_InvestFunds_Verify_CancelAutoSubFunction">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+
+    </test>
+    <test thread-count="5" name="Sprint 23">
+        <classes>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_29084_VerifyUserSelectPortfolioFromDropdown" >
+                <parameter name="loginname" value="super703"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes" />
+            </class>
+
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_29082_InternationalBrokerageEndtoEnd" >
+                <parameter name="loginname" value="super703"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes" />
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_29082_InternationalBrokerageInternalTransferToLB" >
+                <parameter name="loginname" value="super703"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes" />
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_29080_SaudiMarket_EndtoEnd" >
+                <parameter name="loginname" value="super703"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes" />
+            </class>
+    </classes>
+        </test>
+</suite>

@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+    <test thread-count="5" name="UCM-Set1">
+        <classes>
+            <class name="Tests.IOS.UCM.IOS_UCM_6532_AddARBAccountIOS">
+                <parameter name="loginname" value="TestUCM37"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6534_EditARBAccountIOS">
+                <parameter name="loginname" value="TestUCM37"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6537_CopyVIBANIOS">
+                <parameter name="loginname" value="TestUCM37"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6536_DeleteARBAccountIOS">
+                <parameter name="loginname" value="TestUCM37"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6549_DeleteCard_MasterIOS">
+                <parameter name="loginname" value="TestUCM37"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6546_AddCardIOS">
+                <parameter name="loginname" value="TestUCM37"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6666_InternalTransfer_LB_LBIOS">
+                <parameter name="loginname" value="Sharad003"/>
+                <parameter name="password" value="Vj123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+
+    <test thread-count="5" name="UCM-Set2">
+        <classes>
+            <class name="Tests.IOS.UCM.IOS_UCM_6572_WithdrawCash_ARC_ARBIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6577_WithdrawCash_ARC_NonARBIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6581_WithdrawCash_LB_ARBIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6581_WithdrawCash_LB_ARBIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <!--<class name="Tests.IOS.UCM.IOS_UCM_6582_WithdrawCash_LB_NonARBIOS" >
+                    <parameter name="loginname" value="TestUCM23" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="IOS" />
+                <parameter name="newLogin" value="Yes" />
+            </class>-->
+            <class name="Tests.IOS.UCM.IOS_UCM_6585_WithdrawCash_AM_ARBIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6586_WithdrawCash_AM_NonARBIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6589_AddCash_ARB_ARCIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6591_AddCash_MasterCard_ARCIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6617_AddCash_ARB_IBIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6623_AddCash_VisaCard_ARCIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6626_AddCash_MasterCard_LBIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6628_AddCash_VisaCard_LBIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6631_AddCash_MasterCard_AMIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6634_AddCash_VisaCard_AMIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6635_AddCash_VisaCard_IB_USD_IOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6637_AddCash_VisaCard_IB_AED_IOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6640_AddCash_Master_IB_KWD_IOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6641_AddCash_Master_IB_BHD_IOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6644_AddCash_Master_IB_SAR_IOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6659_InternalTransfer_ARC_LBIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6661_InternalTransfer_ARC_AMIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6663_InternalTransfer_LB_ARCIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6668_InternalTransfer_LB_AMIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6669_InternalTransfer_LB_IB_GBP_IOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6671_InternalTransfer_ARC_IB_EUR_IOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6673_InternalTransfer_AM_ARCIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6677_InternalTransfer_ARC_IB_QAR_IOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6680_InternalTransfer_AM_LBIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6682_InternalTransfer_IB_ARCIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>   </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6683_InternalTransfer_IB_AMIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6686_InternalTransfer_IB_LBIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.UCM.IOS_UCM_6687_InternalTransfer_IB_IBIOS">
+                <parameter name="loginname" value="TestUCM23"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+
+</suite>
+

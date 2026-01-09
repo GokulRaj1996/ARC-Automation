@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Android_Regression_Pack">
+    <test thread-count="5" name="RegressionTest_Set1">
+        <classes>
+     <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6524_Investment_ValidatingChoosingPortfolioDropDown_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6522_CheckUIDesign_CashManagement">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6226_QuickActionButton_Options">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6221_QuickActionButtonClickable">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6199_ValidatingAIRajhiMashorahPortfolio_CashManagement">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6190_RoboAvailableCash_CheckUIDesign_CashManagement">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6126_Validating_ReachingOTPScrenn_WithdrawProcess">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6065_Investment_Verify_ConfirmButton_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6063_Confirm_Investment_Details_USD_SideMenu">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6052_Investment_ValidatingChoosingPortfolioDropDown_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="NO"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6050_Investment_Validating_ChoosingThePortfolio_SelectingPortfolioScreen_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6045_Investment_Verify_InvestmentAmountE2E_Scenario_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6042_Investment_Verify_InvestmentAmountE2E_Scenario_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6023_Investment_MaximumAmountValidation_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6020_Investment_MinimumAmountValidation_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6018_Investment_InvalidAmountValidation_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6016_Investment_InvestmentAmountValidation_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6012_Investment_VerifyAmountField_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6011_Investment_display_MashorahScreen_InvestmentAmount_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6007_Investment_UIDesign_SelectingPortfolio_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6006_Investment_UIDesign_SelectingPortfoilo_PopUP_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6003_Investment_MinimumAmountValidation_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6002_Investment_MaximumAmountValidation_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_5999_Investment_InvalidAmountValidation_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="NO"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_5996_Investment_VerifyAmountField_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_5994_Investment_display_MashorahScreen_InvestmentAmount_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_5992_Investment_Verify_InvestmentAmountE2E_Scenario_SAR_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_5990_Investment_Verify_InvestmentAmountE2E_Scenario_USD_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_5924_SourceOfCash_EndToEnd_Scenario_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_5919_Investment_Verify_InvestmentAmountE2E_Scenario_ARC_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_5911_Investment_Verify_Options_SourceOfCash_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_5880_Validating_ReachingOTPScrenn_WithdrawProcess">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="NO"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_5856_UIDesign_sideMenu_RegisteredRoboCustomer">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_5854_UIDesign_SideMenu_ActivatedRoboCustomer">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_5852_Validate_InvestYourGoal_Functionality_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_7558_Validating_Withdraw_Functionality_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_7554_Validating_RealMoney_Invest_Withdraw_Functionality_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_7553_Validating_RealMoney_More_Functionality_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_7552_Validating_RealMoney_History_Functionality_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_7551_Validating_RealMoney_Composition_Functionality_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_7547_Validate_LongPressPortfolio">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_7545_Delete_DraftPortfolio">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_7544_Edit_RiskPortfolio">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_7543_Create_DraftPortfolio_RiskProfile">
+                <parameter name="loginname" value="Robo03"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6086_End_to_End_Scenario_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6089_Verify_Confirmation_screen_Source_Cash_SAR">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6088_Verify_Confirmation_screen_Source_Cash_USD">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6090_Confirm_Investment_Details">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6092_Confirm_Investment_Details_E2E_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6064_Confirm_Investment_Details_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="NO"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6041_Validate_functionality_Confirm_button_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6092_Confirm_Investment_Details_E2E_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_5925_E2E_investment_performed_SuperApp_side_menu_SAR_SA_Portfolio">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6033_Validate_select_source_cash_pop_up_investment_portfolio_side_menu">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_7538_Validate_Intro_screens_functionality">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_7541_ValidateHomeScreen">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+    <test thread-count="5" name="RoboApp_RegressionTest_Set2">
+        <classes>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6477_Check_GoToMashorahButtonDisplay_NonRoboCustomer">
+                <parameter name="loginname" value="TestAuto388"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6276_Validate_functionality_Subscribe">
+                <parameter name="loginname" value="TestAuto388"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6254_AddMashorahE2E">
+                <parameter name="loginname" value="TestAuto388"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_6249_FunctionalityOfQuickNavigation">
+                <parameter name="loginname" value="TestAuto388"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.RoboApp.Android_Robo_ASA_7540_ValidateDiscovery">
+                <parameter name="loginname" value="TestAuto56"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+</suite>

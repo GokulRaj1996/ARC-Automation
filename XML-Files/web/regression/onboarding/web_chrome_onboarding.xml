@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="WEB_Regression_Pack_Stable">
+    <test thread-count="1" name="SupperWeb_Onboarding" enabled="true">
+    <classes>
+<!--        <class name="Tests.Web.onboarding.ARCD_39716_40213_SuperApp_ARB_UserOnboarding">-->
+<!--            <parameter name="loginname" value="None"/>-->
+<!--            <parameter name="password" value="None"/>-->
+<!--            <parameter name="executionDevie" value="Web"/>-->
+<!--            <parameter name="newLogin" value="Yes"/>-->
+<!--        </class>-->
+<!--        <class name="Tests.Web.onboarding.ARCD_39728_40215_SuperApp_Non_ARB_UserOnboarding">-->
+<!--            <parameter name="loginname" value="None"/>-->
+<!--            <parameter name="password" value="None"/>-->
+<!--            <parameter name="executionDevie" value="Web"/>-->
+<!--            <parameter name="newLogin" value="Yes"/>-->
+<!--        </class>-->
+        <class name="Tests.Web.onboarding.ARCD_40327_Change_Mobile_Number_Onboarding">
+            <parameter name="loginname" value="None"/>
+            <parameter name="password" value="None"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+    </classes>
+
+
+    </test>
+
+</suite>

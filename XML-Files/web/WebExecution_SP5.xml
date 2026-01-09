@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="WEB_Regression_Pack_SP5">
+
+    <test thread-count="1" name="SupperWeb_SP5Test" enabled="true">
+    <classes>
+        <class name="Tests.Web.ASW_4103_ASW_2248_CreateNewDashboard">
+            <parameter name="loginname" value="super507"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+        <class name="Tests.Web.ASW_4103_ASW_2015_2016_2024_2022_2073_2155_ToVerifyWhetherUserIsAbleToChooseSaudiMarketFromMarketFilter">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+        <class name="Tests.Web.ASW_4103_ASW_2152_2149_2150_CheckThatCustomerCanChoosePeriod1D5D3M6M1Y">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+        <class name="Tests.Web.ASW_4103_ASW_2222_2224_2225_2227_DashboardLandingScreenVerification">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+
+
+        <class name="Tests.Web.ASW_4103_ASW_2185_PortfolioSectionDashboard">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+        <class name="Tests.Web.ASW_4103_ASW_2092_2097_2099_2124_2132_2103_GlobalSearch">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+        <class name="Tests.Web.ASW_4103_ASW_2001_2002_2006_MarketDepthSectionOnDashboard">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+        <class name="Tests.Web.ASW_4103_ASW_2040_2046_2038_WatchlistSectionOnDashboard">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+
+    </classes>
+    </test>
+
+</suite>

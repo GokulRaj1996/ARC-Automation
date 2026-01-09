@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<!--<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">-->
+<suite name="SuperApp IOS Pack">
+
+<test name="International" enabled ="false">
+    <classes>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17697_IB_Cash_Transfer_Portfolio_To_ARC_Not_Enough_Cash">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17447_IB_CashTransfer_FromAccountToPortfolio">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17504_InternalTransfer_IB_IB">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17524_IB_Trade_Insufficient_Cash_LimitOrder">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17525_IB_Trade_Insufficient_Cash_MarketOrder">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17480_IB_Cash_Transfer_Portfolio_To_ARC">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17702_IB_Addcash_from_ARB_Account_to_ARCAccount">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17724_IB_Display_International_Brokerage_Portfolios_List">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17838_IB_Trade_Sell_LimitOrder">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17529_IB_Verify_functionality_cancel_Orders">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17542_IB_Check_Trading_Session_Availability">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_25487_Dashboard_VerifyTheCurrencyOfDisplayed_IB_Portfolios">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_25491_IB_Trade_Navigate_To_AbuDhabi_Dubai">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_25493_IB_Portfolio_Amount_Currency">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_25495_IB_Add_AED_Portfolio_Filter">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17972_Discover_Check_About_Brokerage">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_29082_InternationalBrokerageEndtoEnd">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_29290_ClosePostionForCoveredCallOrder">
+            <parameter name="loginname" value="hasan99"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_29286_Close_Position_Long_Put_Orders">
+            <parameter name="loginname" value="hasan99"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_29286_Close_Position_Long_Put_Orders">
+            <parameter name="loginname" value="hasan99"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_29285_Close_Position_Long_Call_Orders">
+            <parameter name="loginname" value="hasan99"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_29282_Place_Long_Put_Orders">
+            <parameter name="loginname" value="hasan99"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+    </classes>
+</test>
+</suite>

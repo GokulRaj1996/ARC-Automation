@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="WEB_Regression_Pack_Negative">
+
+    <test thread-count="1" name="SupperWeb_SP4NegativeTest" enabled="true">
+    <classes>
+
+        <class name="Tests.Web.ASW_3538_EmailAddressInvalidOTP">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+        <class name="Tests.Web.ASW_3506_InvalidPassword">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+        <class name="Tests.Web.ASW_3513_UnmatchedPassword">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+        <class name="Tests.Web.ASW_3521_lastFivePassword">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+        <class name="Tests.Web.ASW_3518_TwoCharRepeatedPassword">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+        <class name="Tests.Web.ASW_3515_withoutLowerUpperNumberPassword">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+        <class name="Tests.Web.ASW_3514_LessThanSixCharPassword">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+        <!--=======================-->
+        <class name="Tests.Web.ASW_1704_NoBasketContainsSymbol">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+        <class name="Tests.Web.ASW_1701_1699_checkBasket_Name_not_supposed_to_be_empty">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+        <class name="Tests.Web.ASW_3493_VerifyEmptyBasketOrderActivation">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+        <class name="Tests.Web.ASW_1609_ValidateUnmatchedSearched">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+        <class name="Tests.Web.ASW_3525_PasswordNegative">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+        <class name="Tests.Web.ASW_4530_ValidateToCancelOrders">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+<!--=======================-->
+        <class name="Tests.Web.ASW_4550_EditOrders">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+        <class name="Tests.Web.ASW_1731_NoBasket">
+            <parameter name="loginname" value="super502"/>
+            <parameter name="password" value="Aa123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+
+
+         <class name="Tests.Web.ASW_4552_SearchOrder">
+             <parameter name="loginname" value="super502"/>
+             <parameter name="password" value="Aa123123"/>
+             <parameter name="executionDevie" value="Web"/>
+             <parameter name="newLogin" value="Yes"/>
+         </class>
+         <class name="Tests.Web.ASW_4533_CancelInvestOrder">
+             <parameter name="loginname" value="super502"/>
+             <parameter name="password" value="Aa123123"/>
+             <parameter name="executionDevie" value="Web"/>
+             <parameter name="newLogin" value="Yes"/>
+         </class>
+
+
+
+
+
+         <class name="Tests.Web.ASW_4557_AddingNewCardNegative">
+             <parameter name="loginname" value="super502"/>
+             <parameter name="password" value="Aa123123"/>
+             <parameter name="executionDevie" value="Web"/>
+             <parameter name="newLogin" value="Yes"/>
+         </class>
+
+
+
+
+
+    </classes>
+    </test>
+
+    <test thread-count="1" name="SupperWeb_SP5" enabled="false">
+
+
+    </test>
+</suite>

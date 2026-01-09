@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<!--<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">-->
+<suite name="SuperApp IOS Pack">
+    <test name="LB Cases" enabled ="true">
+        <classes>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17227_LB_Create_Delete_Alert_With_Negative_Scenarios">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Target@1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17232_Create_basket_With_Without_Condition_And_Negative_Scenarios">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Target@1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+           <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17381_Verify_Internal_Security_Transfer">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Target@1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17332_LB_Check_If_the_user_saves_a_preferred_portfolio">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Target@1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17469_Redeem_Partial_Mokafaa_Points">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Target@1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17546_Portfolio_Preferences_Verify_portfolio_not_hide_if_having_holding">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Target@1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17720_Saudi_FundOut">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Target@1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17395_MurabahaApp_Overdraft_MarginCash">
+                <parameter name="loginname" value="autom06"/>
+                <parameter name="password" value="Target@1234"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17242_LB_Sell_Order_Different_Validity">
+                <parameter name="loginname" value="super700"/>
+                <parameter name="password" value="Zz123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17605_SaudiMarket_Buy_FOK_Market_order">
+                <parameter name="loginname" value="super700"/>
+                <parameter name="password" value="Zz123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17250_LB_Edit_Order_Price_Far_Away_Not_Enough_Power">
+            <parameter name="loginname" value="super700"/>
+            <parameter name="password" value="Zz123123"/>
+            <parameter name="executionDevie" value="IOS"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17389_LB_Place_Sukuk_Buy_order">
+                <parameter name="loginname" value="auto94"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17436_Verify_whether_user_create_edit_watchlist">
+                <parameter name="loginname" value="auto94"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17462_IB_Cancel_Orders">
+                <parameter name="loginname" value="auto94"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17533_Liquidate_Portfolio">
+                <parameter name="loginname" value="auto94"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17468_LB_Validate_Deffered_Orders_Functionality">
+                <parameter name="loginname" value="super700"/>
+                <parameter name="password" value="Zz123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17686_SaudiMarket_Conditional_Order_Empty_Value">
+                <parameter name="loginname" value="super700"/>
+                <parameter name="password" value="Zz123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17717_SaudiMarket_Sell_Limit_Order_Price_OutOf_range">
+                <parameter name="loginname" value="super700"/>
+                <parameter name="password" value="Zz123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17466_LB_Edit_Orders_Functionality">
+                <parameter name="loginname" value="super700"/>
+                <parameter name="password" value="Zz123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17123_Saudi_Cancel_Order">
+                <parameter name="loginname" value="super700"/>
+                <parameter name="password" value="Zz123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_25420_SaudiMarket_Take_Profit_Order">
+                <parameter name="loginname" value="auto94"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_25417_SaudiMarket_Stop_Loss_Order">
+                <parameter name="loginname" value="auto94"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_25421_SaudiMarket_Sukuk_Stop_Loss_Order">
+                <parameter name="loginname" value="auto94"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_25423_SaudiMarket_Sukuk_Take_Profit_Order">
+                <parameter name="loginname" value="auto94"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17721_Saudi_CashTransfer_AddCash">
+                <parameter name="loginname" value="auto94"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_25348_LB_Verify_StopLoss_TakeProfit_Orders">
+                <parameter name="loginname" value="auto94"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17611_Verify_Tradable_Rights">
+                <parameter name="loginname" value="auto94"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17662_LB_Sell_Qty_More_Than_Holding">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_25965_Murabaha_Historical_Data_ReportingScreen">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_25711_LB_Market_Requests_List">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_UCM_10346_IPO_Subscribe_LB_Source_Of_Cash">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_UCM_10345_IPO_Subscribe_LB_Source_Of_Cash_ARC">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_28946_Verify_FunctionalityOf_EditBasketOrder">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_28948_To_verify_functionality_Conditional_Order_Create">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_28950_To_verify_share_concentration_button_Murabaha_portfolios">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_29017_Generate_GainLoss_ReportIOS">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_29080_SaudiMarket_EndtoEnd">
+                <parameter name="loginname" value="super700"/>
+                <parameter name="password" value="Zz123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17210_Delete_Basket">
+                <parameter name="loginname" value="super700"/>
+                <parameter name="password" value="Zz123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17629_LB_Place_Sukuk_Buy_order">
+                <parameter name="loginname" value="auto94"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_29154_SaudiMarketEndtoEnd">
+                <parameter name="loginname" value="auto94"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17665_LB_OrderList_Validate_OrderList_Functionality">
+                <parameter name="loginname" value="auto94"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+</suite>

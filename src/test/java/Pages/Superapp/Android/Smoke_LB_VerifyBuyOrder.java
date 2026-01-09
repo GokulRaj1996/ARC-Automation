@@ -1,0 +1,74 @@
+package Pages.Superapp.Android;
+
+import Report.ReportManager;
+import Tests.BaseTest;
+import com.shaft.driver.SHAFT;
+import org.openqa.selenium.By;
+
+public class Smoke_LB_VerifyBuyOrder {
+	public SHAFT.GUI.WebDriver driver;
+	ReportManager ReportManager;
+	public Smoke_LB_VerifyBuyOrder(SHAFT.GUI.WebDriver driver) {
+		this.driver = driver;
+	}
+	
+	public static final By discoverMenu=By.id("com.alrajhicapital:id/homepage_tab_4");
+    public static final By gotitBTN=By.id("com.alrajhicapital:id/Got_it");
+    public static final By exploreStock=By.id("com.alrajhicapital:id/sm_explore_market");
+    public static final By skipBTN=By.id("com.alrajhicapital:id/skip");
+    public static final By selectStock=By.id("com.alrajhicapital:id/stock_row_press1");
+    //public static final By buyBTN_Popup=By.id("com.alrajhicapital:id/overview_action_1");
+    public static final By buyBTN=By.id("com.alrajhicapital:id/overview_action_1");
+    public static final By stockQTY=By.id("com.alrajhicapital:id/trade_pad_quantity_input");
+    public static final By placeOrder=By.id("com.alrajhicapital:id/trade_pad_place_order_button");
+    public static final By confirmBTN=By.id("com.alrajhicapital:id/send_normal_order_confirm_button");
+    public static final By successMessage=By.xpath("//android.widget.TextView[@text=\"Order successfully placed\"]");
+    public static final By viewActiveOrder=By.id("com.alrajhicapital:id/view_active_orders_button");
+    public static final By backBTN=By.id("com.alrajhicapital:id/app_bar_back_button");
+    public static final By HomeBtn=By.id("com.alrajhicapital:id/homepage_tab_0");
+    
+    public void SMVerifyBuyOrder() {
+    	
+    	try {
+    		
+    		ReportManager = new ReportManager(driver);
+    		driver.element().click(discoverMenu);
+			ReportManager.LogResult("micPass","Click on Discover Menu","Discover Menu Clicked Sucessfully");
+			ReportManager.clickGotit();
+			ReportManager.LogResult("micPass","Click on Settings Link","Settings Link Clicked Sucessfully");			
+			driver.element().click(exploreStock);
+			ReportManager.LogResult("micPass","Click on Explore Stock","Explore Stock Link Clicked Sucessfully");
+			ReportManager.clickSkip();
+			ReportManager.LogResult("micPass","Click on Skip button","Skip button Clicked Sucessfully");
+			driver.element().click(selectStock);
+			ReportManager.LogResult("micPass","Select the Stock to Perform Buy Order","Stock Selected Successfully");
+			driver.element().click(buyBTN);
+			ReportManager.LogResult("micPass","Click on Buy Button","Buy Button Clicked Successfully");
+			driver.element().click(stockQTY);
+			Thread.sleep(10000);
+			driver.element().typeAppend(stockQTY, "15");
+			ReportManager.LogResult("micPass","Enter the Buy Qty","Buy Qty Entered Successfully");
+			driver.element().touch().hideNativeKeyboard();
+			driver.element().click(placeOrder);
+			ReportManager.LogResult("micPass","Click on Place Order Buy Button","Place Order Buy Button Clicked Successfully");
+			driver.element().click(confirmBTN);
+			ReportManager.LogResult("micPass","Click on Confirm Button","Confirm Button Clicked Successfully");
+			Boolean elementstus=driver.element().isElementDisplayed(successMessage);			
+			if (elementstus == true) {
+				ReportManager.LogResult("micPass", "Check if Susscess Message is Displayed or Not", "Susscess Message is Displayed Successfully");						
+				driver.element().click(viewActiveOrder);
+				driver.element().click(skipBTN);
+				ReportManager.LogResult("micPass","Click on Skip button","Skip button Clicked Sucessfully");
+				driver.element().click(backBTN);				
+				BaseTest.executionStatus="Success";
+			}else {
+				ReportManager.LogResult("micFail", "Check if Susscess Message is Displayed or Not", "Error on Place Order in SM");
+			}	
+			
+		} catch (Exception e) {
+			ReportManager.LogResult("micFail","Edit Personal Info","Error on Edit Personal Info: /n"+e.getMessage());
+			e.printStackTrace();
+		}
+    	  
+    }
+}

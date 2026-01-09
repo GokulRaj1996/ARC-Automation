@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+
+
+
+    <test thread-count="5" name="SuperAppSanitySet2_TraderMode_AM" enabled="true">
+        <classes>
+<!--            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29162_Traders_Mode_Add_Cash_Functionality">-->
+<!--                <parameter name="loginname" value="Super902"/>-->
+<!--                <parameter name="password" value="Aa123123"/>-->
+<!--                <parameter name="executionDevie" value="Android"/>-->
+<!--                <parameter name="newLogin" value="Yes"/>-->
+<!--            </class>-->
+            <class name="Tests.Android.NewSanity.Android_ASA_17101_functionalityOfDiscoverTab">
+                <parameter name="loginname" value="Testauto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+<!--    <test thread-count="5" name="SuperAppSanitySet1_TraderMode_Settings" enabled="true">-->
+<!--        <classes>-->
+<!--            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29120_SuperAppLite_Enable_Disable">-->
+<!--                <parameter name="loginname" value="Super902"/>-->
+<!--                <parameter name="password" value="Aa123123"/>-->
+<!--                <parameter name="executionDevie" value="Android"/>-->
+<!--                <parameter name="newLogin" value="Yes"/>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--</test>-->
+
+
+</suite>
+

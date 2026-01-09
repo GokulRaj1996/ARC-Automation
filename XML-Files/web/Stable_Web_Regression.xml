@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="WEB_Regression_Pack_Stable">
+
+    <test thread-count="1" name="SupperWeb_SP2" enabled="false">
+    <classes>
+
+
+
+<!--        <class name="Tests.Web.ASW_2362_CheckDeleteStockEndToEndScenario">-->
+<!--            <parameter name="loginname" value="autoo031"/>-->
+<!--            <parameter name="password" value="Target@123"/>-->
+<!--            <parameter name="executionDevie" value="Web"/>-->
+<!--            <parameter name="newLogin" value="Yes"/>-->
+<!--        </class>-->
+<!--        <class name="Tests.Web.ASW_748_CheckUserDeleteOneStockAtATime">-->
+<!--            <parameter name="loginname" value="autoo031"/>-->
+<!--            <parameter name="password" value="Target@123"/>-->
+<!--            <parameter name="executionDevie" value="Web"/>-->
+<!--            <parameter name="newLogin" value="No"/>-->
+<!--        </class>-->
+
+
+    </classes>
+    </test>
+
+    <test name="SP3_Saudi_Stock" enabled="false">
+        <classes>
+<!--            <class name="Tests.Web.ASW_903_906_908_909_SuperApp_Saudi_ConditionalOrder">-->
+<!--                <parameter name="loginname" value="autoo031"/>-->
+<!--                <parameter name="password" value="Target@123"/>-->
+<!--                <parameter name="executionDevie" value="Web"/>-->
+<!--                <parameter name="newLogin" value="Yes"/>-->
+<!--            </class>-->
+            <class name="Tests.Web.ASW_910_4573_SuperApp_Saudi_ConditionalOrderCreation">
+                <parameter name="loginname" value="autoo031"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_912_SuperApp_Saudi_DeferedOrderCreation">
+                <parameter name="loginname" value="autoo031"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+    <test name="SP3_Saudi_Stock" enabled="true">
+    <classes>
+                <class name="Tests.Web.ASW_662_736_846_ValidateAddStocksAtWatchlistPage">
+                    <parameter name="loginname" value="autoo031"/>
+                    <parameter name="password" value="Target@123"/>
+                    <parameter name="executionDevie" value="Web"/>
+                    <parameter name="newLogin" value="Yes"/>
+                </class>
+    </classes>
+    </test>
+
+    <test name="Extra_cases" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_611_631_NoAlert">
+                <parameter name="loginname" value="super507"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+<!--            <class name="Tests.Web.ASW_556_686_SuperApp_Web_ValidateNoWatchListMsg">-->
+<!--                <parameter name="loginname" value="super507"/>-->
+<!--                <parameter name="password" value="Aa123123"/>-->
+<!--                <parameter name="executionDevie" value="Web"/>-->
+<!--                <parameter name="newLogin" value="Yes"/>-->
+<!--            </class>-->
+
+        </classes>
+    </test>
+</suite>

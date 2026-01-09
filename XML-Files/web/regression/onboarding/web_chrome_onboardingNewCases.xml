@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="WEB_Regression_Pack_Stable">
+    <test thread-count="1" name="SupperWeb_Onboarding_NewCases" enabled="true">
+    <classes>
+        <class name="Tests.Web.onboarding.edit.ARCD_43744_43818_43967_SuperApp_ARB_ValidateFinancialStepsAndEditPersonalInfo">
+            <parameter name="loginname" value="None"/>
+            <parameter name="password" value="None"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+        <class name="Tests.Web.onboarding.edit.ARCD_43859_SuperApp_ARB_ValidateSaudiMinorOnboarding">
+            <parameter name="loginname" value="None"/>
+            <parameter name="password" value="None"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+    </classes>
+
+
+    </test>
+
+</suite>

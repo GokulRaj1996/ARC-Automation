@@ -1,0 +1,89 @@
+package Pages.UCM.IOS;
+
+import java.util.Random;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.interactions.Actions;
+
+import com.ibm.db2.jcc.am.by;
+import com.shaft.driver.SHAFT;
+import com.shaft.gui.element.TouchActions.KeyboardKeys;
+import com.shaft.tools.io.internal.ReportManagerHelper;
+
+import Helper.OtpReader;
+import Report.ReportManager;
+import Tests.BaseTest;
+import io.appium.java_client.AppiumBy;
+import io.appium.java_client.PerformsTouchActions;
+import io.appium.java_client.TouchAction;
+import io.appium.java_client.touch.offset.PointOption;
+
+public class UCM_6589_AddCash_ARB_ARCIOS {
+	public SHAFT.GUI.WebDriver driver;
+	ReportManager ReportManager;
+	public UCM_6589_AddCash_ARB_ARCIOS(SHAFT.GUI.WebDriver driver) {
+		this.driver = driver;
+	}
+	
+	public static final By AddCashBTN=By.id("com.alrajhicapital:id/button_0");
+	public static final By selectARC=By.name("com.alrajhicapital:id/source_card_arb_account");
+	public static final By selectAccount=By.name("com.alrajhicapital:id/transfer_option_0");
+	public static final By withDrawAmount=By.xpath("//XCUIElementTypeTextField[@name=\"com.alrajhicapital:id/ucm_amount_input\"]");
+	public static final By selectBenf=By.name("com.alrajhicapital:id/source_card_arc_account");
+	public static final By selectBenfARB=By.xpath("//android.widget.TextView[contains(@text,'SA90')]");
+	public static final By TransferCashBTN=By.name("com.alrajhicapital:id/transfer_cash_button");
+	public static final By confirmBTN=By.name("com.alrajhicapital:id/confirm_button");
+	public static final By successMessage=By.name("com.alrajhicapital:id/homepage_tab_0");
+	public static final By doneBTN=By.xpath("//android.widget.TextView[@text='Done']");
+	public static final By hideKeyBoard=By.xpath("(//XCUIElementTypeStaticText[@name=\"com.alrajhicapital:id/text_press\"])[6]");
+	 public static final By NotNow = AppiumBy.xpath("//XCUIElementTypeButton[@name=\"Not Now\"]");
+	
+    public void AddCash_ARB_ARCIOS() {
+    	
+    	try {
+    		Random rand = new Random();
+    		int RN=rand.nextInt(99)+100;	
+    		ReportManager = new ReportManager(driver);
+			driver.element().click(AddCashBTN);
+			Actions HideKeyboard = new Actions(driver.getDriver());
+    		Thread.sleep(5000);
+			ReportManager.LogResult("micPass","Click on Add Cash Button","Add Cash Button Clicked");
+			driver.element().click(selectARC);
+			ReportManager.LogResult("micPass","Select the Source","ARB Account is Selected as Source");
+			driver.element().click(selectAccount);
+			ReportManager.LogResult("micPass","Select the ARB Account","ARB Account is Selected from the List");			
+			Thread.sleep(10000);
+			driver.element().typeAppend(withDrawAmount, Integer.toString(RN));
+			driver.element().click(hideKeyBoard);
+			ReportManager.LogResult("micPass","Enter the Add Cash Amount","Add Cash Amount entered as "+Integer.toString(RN)+" SAR");
+			driver.element().click(selectBenf);
+			ReportManager.LogResult("micPass","Select Designation for Add Cash","ARC Selected for Cash Transfer");
+			
+			driver.element().click(TransferCashBTN);
+			ReportManager.LogResult("micPass","Click on Transfer Cash Button","Transfer Cash Button Clicked Successfully");
+			driver.element().click(confirmBTN);
+			ReportManager.LogResult("micPass","Click on Confirm Button","Confirm Button Clicked Successfully");
+			Thread.sleep(20000);
+			//OtpReader.otpReader();
+			Actions actions = new Actions(driver.getDriver());
+		    actions.sendKeys("1234").perform();
+		    Thread.sleep(5000);
+		    new TouchAction((PerformsTouchActions) driver.getDriver())	
+    		.tap(PointOption.point(200, 850)).perform();
+		    driver.element().click(NotNow);
+			Boolean elementstus=driver.element().isElementDisplayed(successMessage);			
+			if (elementstus == true) {
+				ReportManager.LogResult("micPass", "Check if Susscess Message is Displayed or Not", "Susscess Message is Displayed Successfully");						
+				//driver.element().click(doneBTN);
+				BaseTest.executionStatus="Success";
+			}else {
+				ReportManager.LogResult("micFail", "Check if Susscess Message is Displayed or Not", "Error on WithDraw Amount");
+			}
+			
+		} catch (Exception e) {
+			ReportManager.LogResult("micFail","ARB_Saudi_Onboarding","Error on ARB_Saudi_Onboarding: /n"+e.getMessage());
+			e.printStackTrace();
+		}
+    	  
+    }
+}

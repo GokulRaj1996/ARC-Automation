@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test thread-count="5" name="Test">
+		<classes>
+
+
+<!--			<class name="Tests.Android.Android_ASA_16399_Setting_Super_App_Font_Size_Validate_the_font_size_page"></class>-->
+<!--				<class name="Tests.Android.Android_ASA_16402_Saudi_Markets_Check_If_the_user_saves_a_preferred_portfolio"></class>-->
+<!--				<class name="Tests.Android.Android_ASA_16412_Saudi_Markets_Place_Sukuk_Buy_order"></class>-->
+<!--				<class name="Tests.Android.Android_ASA_16424_Ehsan_Quick_Donation"></class>-->
+<!--				<class name="Tests.Android.Android_ASA_16446_Reset_password_android"></class>-->
+<!--				<class name="Tests.Android.Android_ASA_16904_IF_To_validate_Invest_functionality_Subscribe_HR"></class>-->
+<!--				<class name="Tests.Android.Android_ASA_16976_IF_To_validate_Invest_functionality_Subscribe_LR"></class>-->
+<!--				<class name="Tests.Android.Android_ASA_17122_SM_Cancel_Order"></class>-->
+<!--				<class name="Tests.Android.Android_ASA_17570_Functionality_of_Profile_Settings"></class>-->
+<!--				<class name="Tests.Android.Android_ASA_17587_Navigate_to_Invite_Friends"></class>-->
+<!--				<class name="Tests.Android.Android_ASA_17591_Check_Notification_tabs"></class>-->
+
+
+
+				
+				
+                  
+
+			<!--
+				<class name="Tests.Android.Android_ASA_16353_IB_StockList_Functionality"></class>
+			<class name="Tests.Android.Android_ASA_17094_MokafaPoints"></class>
+			<class name="Tests.Android.Android_ASA_17143_Explore_Sector"></class>
+			<class name="Tests.Android.Android_ASA_16404_Verify_International_Trade_funtionality"></class>
+			<class name="Tests.Android.Android_ASA_16359_IB_Stocks_Discover"></class>
+		<class name="Tests.Android.Android_ASA_16353_IB_StockList_Functionality"></class>
+			<class name="Tests.Android.Android_ASA_17094_MokafaPoints"></class>
+			<class name="Tests.Android.Android_ASA_17143_Explore_Sector"></class>
+	<class name="Tests.Android.Android_ASA_16404_Verify_International_Trade_funtionality"></class>
+			<class name="Tests.Android.Android_ASA_16359_IB_Stocks_Discover"></class>
+			<class name="Tests.Android.Android_ASA_16353_IB_StockList_Functionality"></class>
+			<class name="Tests.Android.Android_ASA_17094_MokafaPoints"></class>
+			<class name="Tests.Android.Android_ASA_17143_Explore_Sector"></class>
+
+
+
+			<class name="Tests.Android.Android_ASA_16305_SaudiMarket_Functionality"></class>
+
+                            <class name="Tests.Android.Android_ASA_16305_SaudiMarket_Functionality" />
+                <class name="Tests.Verify_ReInvest_Toggle_Button" />
+                <class name="Tests.Generate_Cash_Transfer_Report" />
+                <class name="Tests.Generate_GainLoss_Report" />
+                <class name="Tests.Verify_Saudi_Market_Action_Menu" />
+                <class name="Tests.Generate_OrderScarch_Report" />
+                <class name="Tests.Generate_Local_Transaction_Report" />
+                <class name="Tests.Verify_Saudi_Market_Action_Menu" />
+                <class name="Tests.SuperAppLoginAllInOneExecution" />
+                <class name="Tests.Generate_OnLine_Statement_Report" />
+                <class name="Tests.EditPersonalInfo" />
+                <class name="Tests.Verify_ReInvest_Toggle_Button" />
+                <class name="Tests.ChangeTheme" />
+                <class name="Tests.Create_SAR_Portfolio" />
+                <class name="Tests.AppiumTest" />
+                <class name="Tests.Verify_Liquidate_Portfolio" />
+                <class name="Tests.SuperAppLoginTest14" />-->
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->

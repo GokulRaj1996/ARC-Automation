@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="WEB_Regression_Pack_Stable">
+
+
+    <test thread-count="1" name="SupperWeb_SP5Test" enabled="true">
+        <classes>
+                        <class name="Tests.Web.New.ARCD_40184_SuperWeb_ValidateSelectSubscriptionOptions">
+                            <parameter name="loginname" value="auto100"/>
+                            <parameter name="password" value="Target@123"/>
+                            <parameter name="executionDevie" value="Web"/>
+                            <parameter name="newLogin" value="Yes"/>
+                        </class>
+                        <class name="Tests.Web.New.ARCD_39799_SuperWeb_ValidateNoMarketParticipationRequest">
+                            <parameter name="loginname" value="auto100"/>
+                            <parameter name="password" value="Target@123"/>
+                            <parameter name="executionDevie" value="Web"/>
+                            <parameter name="newLogin" value="Yes"/>
+                        </class><class name="Tests.Web.New.ARCD_39800_SuperWeb_ValidateNoSubscription">
+                            <parameter name="loginname" value="auto100"/>
+                            <parameter name="password" value="Target@123"/>
+                            <parameter name="executionDevie" value="Web"/>
+                            <parameter name="newLogin" value="Yes"/>
+                        </class><class name="Tests.Web.New.ARCD_39864_SuperWeb_ValidateSaudiInDiscover">
+                            <parameter name="loginname" value="auto100"/>
+                            <parameter name="password" value="Target@123"/>
+                            <parameter name="executionDevie" value="Web"/>
+                            <parameter name="newLogin" value="Yes"/>
+                        </class><class name="Tests.Web.New.ARCD_39865_SuperWeb_ValidateNOMUCSubscription">
+                            <parameter name="loginname" value="auto100"/>
+                            <parameter name="password" value="Target@123"/>
+                            <parameter name="executionDevie" value="Web"/>
+                            <parameter name="newLogin" value="Yes"/>
+                        </class><class name="Tests.Web.New.ARCD_39799_SuperWeb_ValidateNoMarketParticipationRequest">
+                            <parameter name="loginname" value="auto100"/>
+                            <parameter name="password" value="Target@123"/>
+                            <parameter name="executionDevie" value="Web"/>
+                            <parameter name="newLogin" value="Yes"/>
+                        </class>
+
+        </classes>
+    </test>
+
+</suite>

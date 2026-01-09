@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+<!--
+    <test thread-count="5" name="UCM-Set1">
+        <classes>
+    <class name="Tests.Regression.UCM.Android.Android_UCM_6704_AddARBAccount" >
+        <parameter name="loginname" value="TestUCM30" />
+        <parameter name="password" value="Target@123" />
+        <parameter name="executionDevie" value="Android" />
+        <parameter name="newLogin" value="Yes" />
+    </class>
+    <class name="Tests.Regression.UCM.Android.Android_UCM_6711_CopyIBAN" >
+        <parameter name="loginname" value="TestUCM30" />
+        <parameter name="password" value="Target@123" />
+        <parameter name="executionDevie" value="Android" />
+        <parameter name="newLogin" value="Yes" />
+    </class>
+ <class name="Tests.Regression.UCM.Android.Android_UCM_6706_EditAccount" >
+        <parameter name="loginname" value="TestUCM30" />
+        <parameter name="password" value="Target@123" />
+        <parameter name="executionDevie" value="Android" />
+        <parameter name="newLogin" value="Yes" />
+    </class>
+              <class name="Tests.Regression.UCM.Android.Android_UCM_6708_DeleteAccount" >
+               <parameter name="loginname" value="TestUCM30" />
+               <parameter name="password" value="Target@123" />
+               <parameter name="executionDevie" value="Android" />
+               <parameter name="newLogin" value="No" />
+           </class>
+
+           <class name="Tests.Regression.UCM.Android.Android_UCM_6718_AddCard_Master" >
+               <parameter name="loginname" value="TestUCM30" />
+               <parameter name="password" value="Target@123" />
+               <parameter name="executionDevie" value="Android" />
+               <parameter name="newLogin" value="Yes" />
+           </class>
+           <class name="Tests.Regression.UCM.Android.Android_UCM_6722_DeleteCard_Master" >
+               <parameter name="loginname" value="TestUCM30" />
+               <parameter name="password" value="Target@123" />
+               <parameter name="executionDevie" value="Android" />
+               <parameter name="newLogin" value="No" />
+           </class>
+               <class name="Tests.Regression.UCM.Android.Android_UCM_6717_AddCard_Visa" >
+                   <parameter name="loginname" value="TestUCM30" />
+                   <parameter name="password" value="Target@123" />
+                   <parameter name="executionDevie" value="Android" />
+                   <parameter name="newLogin" value="No" />
+               </class>
+&lt;!&ndash;    <class name="Tests.Regression.UCM.Android.Android_UCM_7033_InternalTransfer_LB_LB_PortfolioDashboard" >
+        <parameter name="loginname" value="Sharad003" />
+        <parameter name="password" value="Vj123123" />
+        <parameter name="executionDevie" value="Android" />
+        <parameter name="newLogin" value="Yes" />
+    </class>&ndash;&gt;
+</classes>
+</test>
+-->
+	<test thread-count="5" name="UCM-Set2">
+	<classes>
+    <class name="Tests.Regression.UCM.Android.Android_UCM_6733_Withdraw_ARC_NonARB" >
+        <parameter name="loginname" value="TestUCM23" />
+        <parameter name="password" value="Target@123" />
+        <parameter name="executionDevie" value="Android" />
+        <parameter name="newLogin" value="Yes" />
+    </class>
+    <class name="Tests.Regression.UCM.Android.Android_UCM_6732_Withdraw_ARC_ARB" >
+        <parameter name="loginname" value="TestUCM23" />
+        <parameter name="password" value="Target@123" />
+        <parameter name="executionDevie" value="Android" />
+        <parameter name="newLogin" value="No" />
+    </class>
+    <class name="Tests.Regression.UCM.Android.Android_UCM_6735_Withdraw_LB_ARB" >
+        <parameter name="loginname" value="TestUCM23" />
+        <parameter name="password" value="Target@123" />
+        <parameter name="executionDevie" value="Android" />
+        <parameter name="newLogin" value="No" />
+    </class>
+  <!--  <class name="Tests.Regression.UCM.Android.Android_UCM_6748_Withdraw_LB_NonARB" >
+        <parameter name="loginname" value="TestUCM23" />
+        <parameter name="password" value="Target@123" />
+        <parameter name="executionDevie" value="Android" />
+        <parameter name="newLogin" value="Yes" />
+    </class>
+    <class name="Tests.Regression.UCM.Android.Android_UCM_6749_Withdraw_AM_ARB" >
+        <parameter name="loginname" value="TestUCM23" />
+        <parameter name="password" value="Target@123" />
+        <parameter name="executionDevie" value="Android" />
+        <parameter name="newLogin" value="No" />
+    </class>
+    <class name="Tests.Regression.UCM.Android.Android_UCM_6752_Withdraw_AM_NonARB" >
+        <parameter name="loginname" value="TestUCM23" />
+        <parameter name="password" value="Target@123" />
+        <parameter name="executionDevie" value="Android" />
+        <parameter name="newLogin" value="Yes" />
+    </class>
+     <class name="Tests.Regression.UCM.Android.Android_UCM_6754_AddCash_ARB_ARC" >
+         <parameter name="loginname" value="TestUCM23" />
+         <parameter name="password" value="Target@123" />
+         <parameter name="executionDevie" value="Android" />
+         <parameter name="newLogin" value="Yes" />
+     </class>
+     <class name="Tests.Regression.UCM.Android.Android_UCM_6756_AddCash_ARB_IB" >
+         <parameter name="loginname" value="TestUCM23" />
+         <parameter name="password" value="Target@123" />
+         <parameter name="executionDevie" value="Android" />
+         <parameter name="newLogin" value="No" />
+     </class>
+     <class name="Tests.Regression.UCM.Android.Android_UCM_6761_AddCash_MasterCard_ARC" >
+         <parameter name="loginname" value="TestUCM23" />
+         <parameter name="password" value="Target@123" />
+         <parameter name="executionDevie" value="Android" />
+         <parameter name="newLogin" value="No" />
+     </class>
+     <class name="Tests.Regression.UCM.Android.Android_UCM_6762_AddCash_Visa_ARC" >
+         <parameter name="loginname" value="TestUCM23" />
+         <parameter name="password" value="Target@123" />
+         <parameter name="executionDevie" value="Android" />
+         <parameter name="newLogin" value="No" />
+     </class>
+     <class name="Tests.Regression.UCM.Android.Android_UCM_6774_AddCash_MasterCard_LB" >
+         <parameter name="loginname" value="TestUCM23" />
+         <parameter name="password" value="Target@123" />
+         <parameter name="executionDevie" value="Android" />
+         <parameter name="newLogin" value="No" />
+     </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6791_AddCash_Visa_IB_SAR" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="No" />
+         </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6789_AddCash_Mada_AM" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="No" />
+         </class>
+             <class name="Tests.Android.UCM.Android_UCM_6633_AddCash_Visa_AM" >
+                 <parameter name="loginname" value="TestUCM23" />
+                 <parameter name="password" value="Target@123" />
+                 <parameter name="executionDevie" value="Android" />
+                 <parameter name="newLogin" value="Yes" />
+             </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6795_AddCash_Visa_IB_USD" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="No" />
+         </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6796_AddCash_Visa_IB_AED" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="No" />
+         </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6800_AddCash_Visa_IB_KWD" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="No" />
+         </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6801_AddCash_Visa_IB_BHD" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="Yes" />
+         </class>
+        <class name="Tests.Regression.UCM.Android.Android_UCM_6773_AddCash_Mada_ARC" >
+            <parameter name="loginname" value="TestUCM23" />
+            <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="Yes" />
+         </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6808_InternalTransfer_LB_ARC" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="No" />
+         </class>-->
+       <!--  <class name="Tests.Regression.UCM.Android.Android_UCM_6806_InternalTransfer_ARC_AM" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="No" />
+         </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6808_InternalTransfer_LB_ARC" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="No" />
+         </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6811_InternalTransfer_LB_AM" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="No" />
+         </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6884_InternalTransfer_LB_IB_GBP" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="No" />
+         </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6814_InternalTransfer_ARC_IB_EUR" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="Yes" />
+         </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6806_InternalTransfer_ARC_AM" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="No" />
+         </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6912_InternalTransfer_AM_IB_QAR" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="No" />
+         </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6919_InternalTransfer_AM_LB" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="Yes" />
+         </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6921_InternalTransfer_IB_ARC" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="No" />
+         </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6924_InternalTransfer_IB_AM" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="No" />
+         </class>
+        <class name="Tests.Regression.UCM.Android.Android_UCM_6925_InternalTransfer_IB_LB" >
+            <parameter name="loginname" value="TestUCM23" />
+            <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="No" />
+         </class>
+         <class name="Tests.Regression.UCM.Android.Android_UCM_6930_InternalTransfer_IB_IB_KWD" >
+             <parameter name="loginname" value="TestUCM23" />
+             <parameter name="password" value="Target@123" />
+             <parameter name="executionDevie" value="Android" />
+             <parameter name="newLogin" value="No" />
+         </class>-->
+</classes>
+</test>
+</suite>
+

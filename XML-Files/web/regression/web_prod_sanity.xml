@@ -1,0 +1,536 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="WEB_Regression_Pack_Stable">
+
+    <test thread-count="1" name="SupperWeb_SP1" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_415_418_465_SuperApp_Web_ValidateTermsAndCondition">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_425_430_469_SuperApp_Web_ValidatePrivacyPolicy">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_446_SuperApp_Web_ValidatePortfoliosPage">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_394_397_401_SuperApp_Web_ValidateReanmePortFoliosFunctinalityWithError">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+
+            <!--&lt;!&ndash;            &lt;!&ndash;            <class name="Tests.Web.ASW_358_Action_menu_stock_Transfer_validate_transfer_of_stocks_from_source_to_destination_portfolio">&ndash;&gt;&ndash;&gt;-->
+            <!--&lt;!&ndash;            &lt;!&ndash;                <parameter name="loginname" value="kelazawy97"/>&ndash;&gt;&ndash;&gt;-->
+            <!--&lt;!&ndash;            &lt;!&ndash;                <parameter name="password" value="Qwe123456"/>&ndash;&gt;&ndash;&gt;-->
+            <!--&lt;!&ndash;            &lt;!&ndash;                <parameter name="executionDevie" value="Web"/>&ndash;&gt;&ndash;&gt;-->
+            <!--&lt;!&ndash;            &lt;!&ndash;                <parameter name="newLogin" value="Yes"/>&ndash;&gt;&ndash;&gt;-->
+            <!--&lt;!&ndash;            &lt;!&ndash;            </class>&ndash;&gt;&ndash;&gt;-->
+
+
+            <class name="Tests.Web.ASW_370_LiquidatePortfolioToVerifyWhenUserClickOnYesLiquidateEntirePortfolio">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <!--            <class name="Tests.Web.ASW_317_503_SuperWeb_priceServiceSubscriptionExpired">-->
+            <!--                <parameter name="loginname" value="None"/>-->
+            <!--                <parameter name="password" value="None"/>-->
+            <!--                <parameter name="executionDevie" value="Web"/>-->
+            <!--                <parameter name="newLogin" value="Yes"/>-->
+            <!--            </class>-->
+
+
+            <class name="Tests.Web.ASW_440_SuperApp_Web_SaudiHoldingDetails">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_461_SuperApp_Web_ValidatePortfoliosPage">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Web.ASW_520_LanguageSelectionOnLoginScreenValidateChangeLanguageReflectedEachScreenSuperWeb">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+
+            <class name="Tests.Web.ASW_444_SuperApp_Web_AllStockSorting">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_435_443_SuperApp_Web_AllHoldingDetails">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+
+            <class name="Tests.Web.ASW_635_SuperApp_Web_CreateNewPortfoliosSaudInvestFunds">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Web.ASW_377_LiquidatePortfolioToVerifyWhenUserClickOnYesLiqidateButtonAfterSelectingHoldings">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+        </classes>
+    </test>
+
+    <test name="SP3_ASW_CASH" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_1044_SuperApp_CashTractionHistory">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+
+    <test name="SP3_ASW_81" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_1063_SuperApp_Saudi_SectorValidation">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_1059_SuperApp_Saudi_SectorReDirection">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+    <test name="SP3_ASW_83" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_1088_SuperApp_Saudi_StockScreener">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_1089_SuperApp_Saudi_SectorDetailed">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_1091__1092_SuperApp_Saudi_SectorStocksDetails">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_1094_SuperApp_Saudi_SectorStocksSelection">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+    <test name="SP3_ASW_80" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_1084_SuperApp_Saudi_TypeOfStockPresenceTASI_NOMUC_SUKUC">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_1085_SuperApp_Saudi_Details_TASI_NOMUC">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_1086_SuperApp_Saudi_Details_SUKUC">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+    <test name="SP3_ASW_90" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_1015_SuperApp_StockDetailsInPortfoliosUnderSector">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_1019_SuperApp_NoHoldingDetailsUnderSetcor">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+    <test name="SP3_CASH" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_1130_SuperApp_CashTransaction">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_1185_4529_SuperApp_CashTransferFromARC">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_1212_SuperApp_CashTransferInternational">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+
+    <test thread-count="1" name="SupperWeb_SP2_Alert" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_600_601_604_962_963_652_655_965_966_SuperApp_Web_CreateNewAlert">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_623_ToVerifyUserCanEditTheActiveAlert">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_624_4569_ToVerifyUserCanModifyTheAlertsField">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+
+    <test thread-count="1" name="SupperWeb_SP2_Tr0ade" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_698_ToVerifyUserCanPlaceSukukOrderWithQuantity">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_1215_ValidateBuyLimitOrder">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_1216_ValidateSellLimitOrder">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_1218_ValidateSellMarketOrder">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_1220_ValidateBuyMarketOrder">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_865_CheckOrderTypeOrderSideBuyAndSell">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_896_PlaceSellOrderWithAllValidityType">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+
+    <test name="SP3_ASW_67" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_613_StopLossEndToEndProcess">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_617_TakeProfitEndToEndProcess">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+
+    <test name="SP3_ASW_42" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_899_900_Shariaa_compliant">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_902_927_NonShariaaSell">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+
+    <test thread-count="1" name="SupperWeb_SP2_WatchList" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_2357_SuperApp_Web_AddStockToWatchList">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_2357_SuperApp_Web_AddStockToWatchList">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_2356_AddingStocksToWatchlistEndToEndScenario">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+
+
+    <test name="SP2_FUNDS" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_678_SuperApp_Web_IF_SuccessMSG">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_753_SuperApp_Web_IF_ReInvestmentDividend">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_739_740_SuperApp_Web_IF_AutoSubscribe">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_755_SuperApp_Web_IF_MonthlySubscription">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_2356_AddingStocksToWatchlistEndToEndScenario">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Web.ASW_887_824_CheckOrderConfirmationScreeDetailsWithConditionalOrderBuyAndSellOrder">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_869_828_CheckQuantityAndAmountOnTradePad">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_2401_2399_ToVerifyFunctionalityOfSMSellStocksProcessTakeProfitEndToEndProcess">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+
+    <test thread-count="1" name="SupperWeb_SP4" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_3601_ASW_1588_1593_1594_1616_1617_OrdersVerifyInvestmentFunds">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_1702_EditOrder">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Web.ASW_3601_ASW_1486_VerifyThatCustomerCanViewOrderCardDetails">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_1507_checkCustomerCanViewOrderDetailsInSection">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_1686_CheckWhetherUserIsAbleToEditBasketForBuyAndSellOrderPlaced">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_1488_VerifyThatCustomerCanViewOrderCardDetailsForStopLossOrTakeProfitOrders">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_1724_1725_1693_1638_3490_3488_checkCustomerCanViewAllHisCreatedBaskets">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_3496_NavigateToProfileIcon">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_3524_3533_PortfolioPreferences">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_3502_EditEmailAddress">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_3530_ChangePassword">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+
+    <test name="SP3_Saudi_Stock" enabled="true">
+        <classes>
+            <!--            <class name="Tests.Web.ASW_903_906_908_909_SuperApp_Saudi_ConditionalOrder">-->
+            <!--                <parameter name="loginname" value="kelazawy97"/>-->
+            <!--                <parameter name="password" value="Qwe123"/>-->
+            <!--                <parameter name="executionDevie" value="Web"/>-->
+            <!--                <parameter name="newLogin" value="Yes"/>-->
+            <!--            </class>-->
+            <class name="Tests.Web.ASW_910_4573_SuperApp_Saudi_ConditionalOrderCreation">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_912_SuperApp_Saudi_DeferedOrderCreation">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+
+
+    <test name="Extra_cases" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_556_686_SuperApp_Web_ValidateNoWatchListMsg">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <!--            <class name="Tests.Web.ASW_1233_ValidateWatchlistCreationLimit">-->
+            <!--                <parameter name="loginname" value="kelazawy97"/>-->
+            <!--                <parameter name="password" value="Qwe123"/>-->
+            <!--                <parameter name="executionDevie" value="Web"/>-->
+            <!--                <parameter name="newLogin" value="Yes"/>-->
+            <!--            </class>-->
+            <class name="Tests.Web.ASW_481_ForgotUsernameCheckTheValidationForValidNIDAndMobileNumberButNotExistNIN">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_594_ErrorMessageInWatchlistWithSpecialChar">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_611_631_NoAlert">
+                <parameter name="loginname" value="kelazawy97"/>
+                <parameter name="password" value="Qwe123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+</suite>

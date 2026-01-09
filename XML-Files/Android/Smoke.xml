@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+	<test thread-count="5" name="Test1">
+		<classes>					
+			<class name="Tests.Android.Sanity.Android_Smoke_SM_VerifyBuyOrder">
+				<parameter name="loginname" value="auto94" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+<!--			<class name="Tests.Android.Sanity.Android_Smoke_AM_VerifyBuyOrder">-->
+<!--				<parameter name="loginname" value="Autom01" />-->
+<!--				<parameter name="password" value="Abc123" />-->
+<!--				<parameter name="executionDevie" value="Android" />-->
+<!--				<parameter name="newLogin" value="Yes" />-->
+<!--			</class>-->
+<!--			<class name="Tests.Regression.UCM.Android.Android_UCM_6804_InternalTransfer_ARC_LB">-->
+<!--				<parameter name="loginname" value="Autom01" />-->
+<!--				<parameter name="password" value="Abc123" />-->
+<!--				<parameter name="executionDevie" value="Android" />-->
+<!--				<parameter name="newLogin" value="No" />-->
+<!--			</class>-->
+<!--			<class name="Tests.Regression.UCM.Android.Android_UCM_6808_InternalTransfer_LB_ARC">-->
+<!--				<parameter name="loginname" value="Autom01" />-->
+<!--				<parameter name="password" value="Abc123" />-->
+<!--				<parameter name="executionDevie" value="Android" />-->
+<!--				<parameter name="newLogin" value="No" />-->
+<!--			</class>-->
+<!--			<class name="Tests.Regression.UCM.Android.Android_UCM_6806_InternalTransfer_ARC_AM">-->
+<!--				<parameter name="loginname" value="auto94" />-->
+<!--				<parameter name="password" value="Target@123" />-->
+<!--				<parameter name="executionDevie" value="Android" />-->
+<!--				<parameter name="newLogin" value="Yes" />-->
+<!--			</class>-->
+<!--			<class name="Tests.Regression.UCM.Android.Android_UCM_6893_InternalTransfer_AM_ARC">-->
+<!--				<parameter name="loginname" value="Autom01" />-->
+<!--				<parameter name="password" value="Abc123" />-->
+<!--				<parameter name="executionDevie" value="Android" />-->
+<!--				<parameter name="newLogin" value="No" />-->
+<!--			</class>-->
+		</classes>
+	</test>
+
+</suite>

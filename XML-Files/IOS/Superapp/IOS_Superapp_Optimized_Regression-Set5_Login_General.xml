@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<!--<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">-->
+<suite name="SuperApp IOS Pack">
+    <test name="General" enabled ="false">
+        <classes>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17391_Ehsan_Quick_Donation_from_SuperApp_Check_the_Ehsan_Donation_Confirmation">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17532_Edit_Personal_InfoIOS">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17099_Verify_DashBoard_Search">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17106_Markets_Verify_Tabs">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17149_Verify_Orders_Functionality">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_25259_Dashboard_Research_Report_Download_PDF">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_28940_Holistic_View_Report">
+                <parameter name="loginname" value="abo3amer"/>
+                <parameter name="password" value="Zxc123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+        </classes>
+    </test>
+    <test name="login"  enabled ="false">
+        <classes>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17255_Validate_forget_MPIN_functionality_with_invalid_password">
+                <parameter name="loginname" value="testauto388"/>
+                <parameter name="password" value="Target@321"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17257_Validate_forget_MPIN_with_validPass_and_SequenceNumbers">
+                <parameter name="loginname" value="testauto388"/>
+                <parameter name="password" value="Target@321"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17261_validate_MPIN_with_valid_credential">
+                <parameter name="loginname" value="testauto388"/>
+                <parameter name="password" value="Target@321"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17296_Normal_Login_Functionality_Combination">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <!-- <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17427_Validate_Password_Functionality">
+                 <parameter name="loginname" value="None"/>
+                 <parameter name="password" value="None"/>
+                 <parameter name="executionDevie" value="IOS"/>
+                 <parameter name="newLogin" value="Yes"/>
+             </class>-->
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17265_Validate_forget_Pass_InvalidNID_And_InvalidMobileNum">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17272_Validate_UserName_ValidNID_And_InValidMobileNum">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17291_Validate_BiometricLogin_ValidUser_And_InValidPassword">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.SuperApp.Regression.IOS_ASA_17392_Validate_Functionality_Of_Biometric_MPIn">
+                <parameter name="loginname" value="testauto388"/>
+                <parameter name="password" value="Target@321"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+</suite>

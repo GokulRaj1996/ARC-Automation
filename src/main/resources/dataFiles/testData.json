@@ -1,0 +1,12 @@
+{
+  "stocks": [
+    {
+      "stock": "1140",
+      "limitPrice": "35"
+    },
+    {
+      "stock": "1120",
+      "limitPrice": "80"
+    }
+  ]
+}

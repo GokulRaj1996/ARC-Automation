@@ -1,0 +1,32 @@
+package Tests.IOS.SuperApp.Regression;
+
+import Pages.Superapp.IOS.HomePage;
+import Pages.Superapp.IOS.ResearchReportsPage;
+import Pages.Superapp.IOS.TopBar;
+import Report.ReportManager;
+import Tests.BaseTest;
+import org.testng.annotations.Test;
+
+public class IOS_ASA_25258_Dashboard_VerifyResearchCardDetails extends BaseTest {
+
+    @Test(description = "IOS_ASA_25258_Dashboard_VerifyResearchCardDetails")
+    public void Dashboard_VerifyResearchCardDetails() throws Exception {
+        String scriptname = this.getClass().getSimpleName();
+        try {
+            ReportManager.CreateResultFile("IOS_ASA_25258_Dashboard_VerifyResearchCardDetails", scriptname);
+            new HomePage(driver)
+//                    .scrollToResearchReports()
+                    .clcikOnViewResearchReports();
+            new ResearchReportsPage(driver)
+                    .validateUserInsideResearchReportsScr();
+            BaseTest.executionStatus = "Success";
+            new TopBar(driver).clickOnBackBtn();
+            new HomePage(driver).ScrollToTheTop();
+            ReportManager.TestCaseExecutiveSummary();
+        } catch (Exception e) {
+            ReportManager.LogResult("micFail", "IOS_ASA_25258_Dashboard_VerifyResearchCardDetails",
+                    "Error on IOS_ASA_25258_Dashboard_VerifyResearchCardDetails: /n" + e.getMessage());
+            e.printStackTrace();
+        }
+    }
+}

@@ -1,0 +1,30 @@
+package Tests.Regression.RoboApp;
+
+import Helper.JsonReaderutils;
+import Pages.ROBO.Regression.Android.GoToMashorah_Portfolio;
+import Pages.ROBO.Regression.Android.Home_SDK;
+import Pages.ROBO.Regression.Android.InvestMyGoal;
+import Report.ReportManager;
+import Tests.BaseTest;
+import org.testng.annotations.Test;
+
+public class Android_Robo_ASA_5994_Investment_display_MashorahScreen_InvestmentAmount_SDK extends BaseTest {
+    @Test(description = " Define & Verify Investment Amount] - To Verify_Investment_display_MashorahScreen_InvestmentAmount (Through SDK)")
+    public void verify_Investment_display_MashorahScreen_InvestmentAmount_SDK() {
+        String scriptname = this.getClass().getSimpleName();
+        try {
+            ReportManager.CreateResultFile("verify_Investment_Display_MashorahScreen_InvestmentAmount_SDK", scriptname);
+            new Home_SDK(driver).clickQuickAction().click_AIRajhiMashorah();
+            new GoToMashorah_Portfolio(driver).selectActivePortfolio_LongPress().click_ActivePortfolio_Invest();
+            new InvestMyGoal(driver)
+                    .verify_LessthanMinimumAmount_ActivePortfolio(JsonReaderutils.getValueByKey("RoboTestData", "LessThanMinimumAmount_USD"));
+            ReportManager.TestCaseExecutiveSummary();
+
+        } catch (Exception e) {
+            ReportManager.LogResult("micFail", "Verify_Investment_display_MashorahScreen_InvestmentAmount_SDK", e.getMessage());
+            throw new RuntimeException(e);
+        }
+    }
+
+
+}

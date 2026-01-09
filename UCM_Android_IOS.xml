@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test thread-count="5" name="UCM-Set1_IOS">
+		<classes>			
+			<class name="Tests.IOS.UCM.IOS_UCM_6534_EditARBAccountIOS">
+				<parameter name="loginname" value="TestAuto782" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6536_DeleteARBAccountIOS">
+				<parameter name="loginname" value="TestAuto782" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6532_AddARBAccountIOS">
+				<parameter name="loginname" value="TestAuto782" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6537_CopyVIBANIOS">
+				<parameter name="loginname" value="TestAuto782" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>			
+			<class name="Tests.IOS.UCM.IOS_UCM_6549_DeleteCard_MasterIOS">
+				<parameter name="loginname" value="TestAuto782" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6546_AddCardIOS">
+				<parameter name="loginname" value="TestAuto782" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6666_InternalTransfer_LB_LBIOS">
+				<parameter name="loginname" value="Sharad003" />
+				<parameter name="password" value="Vj123123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+		</classes>
+	</test>
+	<test thread-count="5" name="UCM-Set2_IOS">
+		<classes>
+			<class name="Tests.IOS.UCM.IOS_UCM_6572_WithdrawCash_ARC_ARBIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6577_WithdrawCash_ARC_NonARBIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6581_WithdrawCash_LB_ARBIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6582_WithdrawCash_LB_NonARBIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6585_WithdrawCash_AM_ARBIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6586_WithdrawCash_AM_NonARBIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6589_AddCash_ARB_ARCIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6591_AddCash_MasterCard_ARCIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6617_AddCash_ARB_IBIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6623_AddCash_VisaCard_ARCIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6626_AddCash_MasterCard_LBIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6628_AddCash_VisaCard_LBIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6631_AddCash_MasterCard_AMIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6634_AddCash_VisaCard_AMIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6635_AddCash_VisaCard_IB_USD_IOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6637_AddCash_VisaCard_IB_AED_IOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6640_AddCash_Master_IB_KWD_IOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6641_AddCash_Master_IB_BHD_IOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6644_AddCash_Master_IB_SAR_IOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6659_InternalTransfer_ARC_LBIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6661_InternalTransfer_ARC_AMIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6663_InternalTransfer_LB_ARCIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>			
+			<class name="Tests.IOS.UCM.IOS_UCM_6668_InternalTransfer_LB_AMIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6669_InternalTransfer_LB_IB_GBP_IOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6671_InternalTransfer_ARC_IB_EUR_IOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6673_InternalTransfer_AM_ARCIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6677_InternalTransfer_ARC_IB_QAR_IOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6680_InternalTransfer_AM_LBIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6682_InternalTransfer_IB_ARCIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6683_InternalTransfer_IB_AMIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6686_InternalTransfer_IB_LBIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.IOS.UCM.IOS_UCM_6687_InternalTransfer_IB_IBIOS" >
+				<parameter name="loginname" value="Autom05" />
+				<parameter name="password" value="Asd123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+		</classes>
+	</test>
+	<test thread-count="5" name="UCM-Set1_Android">
+		<classes>
+			<class name="Tests.Android.UCM.Android_UCM_6533_EditARBAccount">
+				<parameter name="loginname" value="TestAuto55" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6535_DeleteARBAccount">
+				<parameter name="loginname" value="TestAuto55" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6531_AddARBAccount">
+				<parameter name="loginname" value="TestAuto55" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>			
+			<class name="Tests.Android.UCM.Android_UCM_6538_CopyVIBAN">
+				<parameter name="loginname" value="TestAuto55" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>			
+			<class name="Tests.Android.UCM.Android_UCM_6548_DeleteCard_Master">
+				<parameter name="loginname" value="TestAuto55" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6547_AddCard">
+				<parameter name="loginname" value="TestAuto55" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6665_InternalTransfer_LB_LB">
+				<parameter name="loginname" value="Sharad003" />
+				<parameter name="password" value="Vj123123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+		</classes>
+	</test>
+	<test thread-count="5" name="UCM-Set2_Android">
+	<classes>
+			<class name="Tests.Android.UCM.Android_UCM_6575_WithdrawCash_ARC_ARB" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6576_WithdrawCash_ARC_NonARB" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6578_WithdrawCash_LB_ARB" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6583_WithdrawCash_LB_NonARB" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6584_WithdrawCash_AM_ARB" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6587_WithdrawCash_AM_NonARB" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6590_AddCash_ARB_ARC" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6618_AddCash_ARB_IB" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6621_AddCash_MasterCard_ARC" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6622_AddCash_Visa_ARC" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6625_AddCash_MasterCard_LB" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6629_AddCash_Visa_LB" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6632_AddCash_MasterCard_AM" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6633_AddCash_Visa_AM" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6636_AddCash_Visa_IB_USD" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6638_AddCash_Visa_IB_AED" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6639_AddCash_Master_IB_KWD" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6642_AddCash_Master_IB_BHD" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6643_AddCash_Master_IB_SAR" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6660_InternalTransfer_ARC_LB" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6662_InternalTransfer_ARC_AM" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6664_InternalTransfer_LB_ARC" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6667_InternalTransfer_LB_AM" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6670_InternalTransfer_LB_IB_GBP" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6672_InternalTransfer_ARC_IB_EUR" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6674_InternalTransfer_AM_ARC" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6678_InternalTransfer_AM_IB_QAR" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6679_InternalTransfer_AM_LB" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6681_InternalTransfer_IB_ARC" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6684_InternalTransfer_IB_AM" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6685_InternalTransfer_IB_LB" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Android.UCM.Android_UCM_6688_InternalTransfer_IB_IB" >
+				<parameter name="loginname" value="Autom01" />
+				<parameter name="password" value="Abc123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="No" />
+			</class>
+		</classes>
+	</test>
+	
+</suite>

@@ -1,0 +1,32 @@
+package Tests.IOS.SuperApp.Sanity;
+
+import org.testng.annotations.Test;
+
+import Pages.Superapp.SanityPages.ASA_16841_Verify_Internal_TransferIOS;
+import Report.ReportManager;
+import Tests.BaseTest;
+
+public class IOS_ASA_16841_Verify_Stock_Transfer_IOS extends BaseTest {
+
+	
+	ASA_16841_Verify_Internal_TransferIOS verifyInternalTransfer;
+
+	@Test(priority = 1)
+	public void Verify_Holdings_Transfer() {
+		verifyInternalTransfer = new ASA_16841_Verify_Internal_TransferIOS(driver);
+		String scriptname = this.getClass().getSimpleName();
+		try {
+			ReportManager.CreateResultFile("Verify_Internal_Transfer",scriptname);
+			verifyInternalTransfer.VerifyInternalStockTransfer();
+			BaseTest.executionStatus = "Success";
+			ReportManager.TestCaseExecutiveSummary();
+		} catch (Exception e) {
+			ReportManager.LogResult("micFail", "Verify_Internal_Transfer",
+					"Error on Verify_Internal_Transfer: /n" + e.getMessage());
+			e.printStackTrace();
+
+		}
+
+	}
+
+}

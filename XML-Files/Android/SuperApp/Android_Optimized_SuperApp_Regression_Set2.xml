@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+
+    <test thread-count="5" name="RegressionTest_Set7_crowdfund_TestCases" enabled="true">
+        <classes>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_28994_CF_InvestRealEstateProject">
+                <parameter name="loginname" value="TestAuto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_28996_CF_RealEstate_OrderList">
+                <parameter name="loginname" value="TestAuto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29006_CF_Browse_Search_Avaiability_InvestRealEstateProject">
+                <parameter name="loginname" value="TestAuto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29008_CF_Browse_Search_UserView_RealEstateProjectDetails">
+                <parameter name="loginname" value="TestAuto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29020_CF_AddCash_ARB_CrowdFund">
+                <parameter name="loginname" value="TestAuto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29022_CF_AddCash_ARC_CF">
+                <parameter name="loginname" value="TestAuto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29024_CF_Withdraw_CF_ARB">
+                <parameter name="loginname" value="TestAuto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29028_CF_InternalTransfer_ARCToCF">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29030_CF_InternalTransfer_CFToARC">
+                <parameter name="loginname" value="TestAuto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29034_CF_InternalTransfer_LBToCF">
+                <parameter name="loginname" value="TestAuto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29038_CF_InternalTransfer_IBToCF">
+                <parameter name="loginname" value="TestAuto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29174_Traders_CF_Source_Cash_Placing_Order">
+                <parameter name="loginname" value="TestAuto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29104_Orders_ALLProductsBitmap_EditActiveOrder">
+                <parameter name="loginname" value="TestAuto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29032_CF_InternalTransfer_CFToLB">
+                <parameter name="loginname" value="TestAuto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29036_CF_InternalTransfer_CFToIB">
+                <parameter name="loginname" value="TestAuto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+        </classes>
+    </test>
+
+
+    <test thread-count="5" name="RegressionTest_Set8_NegativeScenarioTestCases" enabled="true">
+        <classes>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17661_LB_Create_Sell_Qty_MoreThanAvailableQty">
+                <parameter name="loginname" value="TestAuto388"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17209_LB_Verify_WarningMessage_Selling_NoStock">
+                <parameter name="loginname" value="TestAuto388"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17243_LB_Verify_WarningMessage_Buy_NoPower">
+                <parameter name="loginname" value="TestAuto388"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17249_PriceLimitFarAway_StockRange">
+                <parameter name="loginname" value="TestAuto388"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17523_IB_BuyOrder_InsufficientFund_limitOrder">
+                <parameter name="loginname" value="TestAuto388"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17526_IB_BuyOrder_InsufficientFund_MarketOrder">
+                <parameter name="loginname" value="TestAuto388"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <!--   <class name="Tests.Regression.SuperApp.Android.Android_ASA_17387"> &lt;!&ndash;Adhir&ndash;&gt;
+                   <parameter name="loginname" value="TestAUto529"/>
+                   <parameter name="password" value="Target@123"/>
+                   <parameter name="executionDevie" value="Android"/>
+                   <parameter name="newLogin" value="Yes"/>
+               </class>
+
+               <class name="Tests.Regression.SuperApp.Android.Android_ASA_17401">&lt;!&ndash;Adhir&ndash;&gt;
+                   <parameter name="loginname" value="TestAUto529"/>
+                   <parameter name="password" value="Target@123"/>
+                   <parameter name="executionDevie" value="Android"/>
+                   <parameter name="newLogin" value="Yes"/>
+               </class>
+
+               <class name="Tests.Regression.SuperApp.Android.Android_ASA_17435">&lt;!&ndash;Adhir&ndash;&gt;
+                   <parameter name="loginname" value="TestAUto529"/>
+                   <parameter name="password" value="Target@123"/>
+                   <parameter name="executionDevie" value="Android"/>
+                   <parameter name="newLogin" value="Yes"/>
+               </class>
+   -->
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17217_Check_Delete_Basket_Positive_Negative_E2E">
+                <parameter name="loginname" value="TestAUto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17234_Create_Basket_WithPreviousName">
+                <parameter name="loginname" value="TestAUto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17713_Orders_NoOrdersMessage">
+                <parameter name="loginname" value="TestAuto388"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+        </classes>
+    </test>
+
+    <test thread-count="5" name="RegressionTest_Set9_MpinRelatedTestCases" enabled="true">
+        <classes>
+
+
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17253_validate_MPIN_with_Invalid_credential">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17256_validate_MPIN_with_valid_credential">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17258_MPINFunction_with_Invalid_MPIN">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17260_MPINFunction_with_valid_MPIN">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17390_validate_the_functionality_Biometric_MPIN">
+                <parameter name="loginname" value="TestAUto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+    <test thread-count="5" name="RegressionTest_Set10_LoginRelatedTestCases" enabled="true">
+        <classes>
+
+
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17297_LoginFunctionality_ValidUserName_InvalidPassword">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17268_Validate_forget_userName_with_Invalid_National_ID_Iqama">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+                <parameter name="nationalid" value="123123123"/>
+                <parameter name="mobileNumber" value="1231231236"/>
+            </class>
+
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17540_Forgot_Password">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17264_Validate_forget_password_with_invalid_National_ID">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+                <parameter name="nationalid" value="123123123"/>
+                <parameter name="mobileNumber" value="1231231236"/>
+            </class>
+
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_17288_ValidUserName_InvalidPassword_BiometricValidation">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+        </classes>
+    </test>
+
+    <test thread-count="5" name="RegressionTest_Set11_TradersModeTestCases" enabled="true">
+        <classes>
+
+
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29167_Traders_Mode_Market_Mashora_Check_customer_can_navigate_to_mashora">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <!-- <class name="Tests.Regression.SuperApp.Android.Android_ASA_25490">&lt;!&ndash;Adhir&ndash;&gt;
+                  <parameter name="loginname" value="TestAUto529"/>
+                  <parameter name="password" value="Target@123"/>
+                  <parameter name="executionDevie" value="Android"/>
+                  <parameter name="newLogin" value="Yes"/>
+              </class>
+
+              <class name="Tests.Regression.SuperApp.Android.Android_ASA_25494">&lt;!&ndash;Adhir&ndash;&gt;
+                  <parameter name="loginname" value="TestAUto529"/>
+                  <parameter name="password" value="Target@123"/>
+                  <parameter name="executionDevie" value="Android"/>
+                  <parameter name="newLogin" value="Yes"/>
+              </class>
+
+              <class name="Tests.Regression.SuperApp.Android.Android_ASA_28947">&lt;!&ndash;Avnish&ndash;&gt;
+                  <parameter name="loginname" value="TestAUto529"/>
+                  <parameter name="password" value="Target@123"/>
+                  <parameter name="executionDevie" value="Android"/>
+                  <parameter name="newLogin" value="Yes"/>
+              </class>
+  -->
+
+
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29139_Traders_Orders_DDL_CrowdFund_E2E_Functionality">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29137_Traders_Orders_DDL_International_E2E_Functionality">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29194_Place_Gift_Request">
+                <parameter name="loginname" value="TestAUto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29272_Place_Gift_Request_Negative_Scenario">
+                <parameter name="loginname" value="TestAUto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+
+
+    <!--    trader-->
+
+    <test thread-count="5" name="RegressionTest_Set12_TraderdsMode_crowdfund_TestCases" enabled="true">
+        <classes>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29172_Traders_Crowd_Funds_Transfer">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29170_Traders_Order_Placement_Market_Tab_Crowd_Fund">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29156_Traders_IB_Sell_Order_Functionality">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+    <test thread-count="5" name="RegressionTest_Set13_TradersMode_TradersModeTestCases" enabled="true">
+        <classes>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29169_Traders_Investment_Funds_E2E_Functionality">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29162_Traders_Mode_Add_Cash_Functionality">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29136_Traders_Orders_DDL_Saudi_E2E_Functionality">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29149_Traders_Create_Alert_Functionality">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+        </classes>
+    </test>
+    <test thread-count="2" name="RegressionTest_Set14_TraderMode_LB" enabled="true">
+        <classes>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29161_Traders_LB_Place_Buy_Market_Order">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29157_Traders_IB_Buy_Order_Functionality">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29271_TASI_NOMUC_Tab_Saudi_Market">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29152_Traders_LB_Sell_Market_Order_Market_Window">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+
+    <test thread-count="5" name="RegressionTest_Set16_TradersMode_AM_TestCases" enabled="true">
+        <classes>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29145_Traders_Investment_Sell_Order_Functionality">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29176_Traders_LB_Functionality_Transfer_Window">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29144_TradersMode_Invest_Order_Functionality">
+                <parameter name="loginname" value="TestAuto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29138_Traders_Orders_DDL_InvestmentFund_E2E_Functionality">
+                <parameter name="loginname" value="TestAuto529"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+    <test thread-count="5" name="RegressionTest_Set15_TradersMode_Setting_TestCases" enabled="true">
+        <classes>
+            <class name="Tests.Regression.SuperApp.Android.Android_ASA_29120_SuperAppLite_Enable_Disable">
+                <parameter name="loginname" value="Super902"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+</suite>
+

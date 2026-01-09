@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test thread-count="5" name="SuperAppSet3">
+		<classes>
+			<class name="Tests.Android.Prod.Production_HealthCheck" >
+				<parameter name="loginname" value="abdulnasir2025" />
+				<parameter name="password" value="At@123123" />
+				<parameter name="executionDevie" value="Android" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+		</classes>
+	</test>
+</suite>

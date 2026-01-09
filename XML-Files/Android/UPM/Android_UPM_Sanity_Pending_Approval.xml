@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+    <listeners>
+        <listener class-name="Tests.SkipTestListener" />
+    </listeners>
+    <test thread-count="5" name="AdultsOnboarding">
+        <classes>
+            <!--      Check that there is a data not used in OnBoarding_IDs.xlsx for this type of user      -->
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6540_6548_ARB_NonSaudi_onboarding_E2E_Pending_Approval">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <!--      Check that there is a data not used in OnBoarding_IDs.xlsx for this type of user      -->
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6542_6550_6562_6588_6567_6583_6577_Non_ARB_Non_Saudi_onboarding_E2E_Pending_Approval">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <!--      Check that there is a data not used in OnBoarding_IDs.xlsx for this type of user      -->
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6538_6546_6558_6585_6564_6581_6574_ARBSaudi_onboarding_E2E_Pending_Approval">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMSanity.Android_UPM_7628_ARB_Change_To_The_Bank_MobileNo">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMSanity.Android_UPM_7626_ARB_Continue_with_MobileNo_NotRegistered">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMSanity.Android_UPM_7227_ARB_Change_Mobile_number">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <!--          the query to make the users expired KYC should be running from UPM Team  -->
+            <class name="Tests.Android.UPM.UPMSanity.Android_UPM_7230_ARB_UpdateKYC">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <!--          the query to make the users expired KYC should be running from UPM Team  -->
+            <class name="Tests.Android.UPM.UPMSanity.Android_UPM_7232_NonARB_UpdateKYC">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+        </classes>
+    </test>
+    <test thread-count="5" name="MinorsOnboarding">
+        <classes>
+            <!--      Check that there is a data not used in OnBoarding_IDs.xlsx for this type of user      -->
+
+            <class name="Tests.Android.UPM.UPMSanity.Android_UPM_6544_ARB_NonSaudi_Minor_Onboarding_End_to_End_flow">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <!--      Check that there is a data not used in OnBoarding_IDs.xlsx for this type of user      -->
+
+            <class name="Tests.Android.UPM.UPMSanity.Android_UPM_6544_ARB_Saudi_Minor_Onboarding_End_to_End_flow">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+        </classes>
+    </test>
+
+    <test name="Family Onboarding">
+        <classes>
+            <class name="Tests.Android.UPM.UPMSanity.Android_UPM_ARCD_19854_19928_ARB_GetFamilyMembersList_MinorOnBoarding">
+                <parameter name="loginname" value="none"/>
+                <parameter name="password" value="none"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Android.UPM.UPMSanity.Android_UPM_ARCD_19777_CheckFamilyMemeberDetails">
+                <parameter name="loginname" value="auto094"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Android.UPM.UPMSanity.Android_UPM_ARCD_19936_NonARB_CheckMinorOnBoarding">
+                <parameter name="loginname" value="auto93"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Android.UPM.UPMSanity.Android_UPM_ARCD_19959_CheckGuardianCanotPerformAnyAction">
+                <parameter name="loginname" value="family127"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+        </classes>
+    </test>
+</suite>

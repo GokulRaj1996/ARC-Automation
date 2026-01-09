@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+    <test thread-count="5" name="SuperAppSet1_Saudhi_Market_Total-21" enabled="true">
+        <classes>
+          <class name="Tests.Android.Sanity.Android_ASA_16324_Request_New_Portfolio">
+                <parameter name="loginname" value="Testauto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="Yes" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16329_Create_SAR_Portfolio">
+                <parameter name="loginname" value="Testauto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16343_Verify_Internal_Transfer">
+                <parameter name="loginname" value="Testauto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16357_Generate_GainLoss_Report">
+                <parameter name="loginname" value="Testauto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16362_Generate_Cash_Transfer_Report">
+                <parameter name="loginname" value="Testauto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16365_Generate_OrderScarch_Report">
+                <parameter name="loginname" value="Testauto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16370_Generate_OnLine_Statement_Report">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="Yes" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16405_Generate_Stock_Transaction_Report">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16302_Verify_Tradeable_Rights">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16319_SaudiMarket_Buy_Market_order">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="Yes" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16316_SaudiMarket_Buy_Limit_Order">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="Yes" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16401_Verify_Basket_Fuctionality">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16376_SaudiMarket_Verify_Action_Menu">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16412_Saudhi_Markets_Place_Sukuk_Buy_order">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="Yes" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_17122_SM_Cancel_Order">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16649_Verify_Liquidate_Portfolio">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16413_SaudiMarket_OrderPlacement_FillOrKill">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_17105_SaudiMarket_Sell_Market_order">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_17110_SaudiMarket_Sell_Limit_Order">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_17576_Functionality_ActiveAlert">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_17579_Functionality_Reached">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+    <test thread-count="5" name="SuperAppSet2_IBTestCases_Total-6" enabled="true">
+        <classes>
+            <class name="Tests.Android.Sanity.Android_ASA_16353_IB_StockList_Functionality">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="Yes" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16368_IB_Portfolio_Functionality">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16375_IB_Verify_Portfolio_DiscoverTab">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16373_IB_BuySell_MarketOrder">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16383_IB_BuySell_LimitOrder">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="Yes" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16386_IB_CancelOrder">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+        </classes>
+    </test>
+    <test thread-count="5" name="SuperAppSet3_AMTestCases_Total-6" enabled="true">
+        <classes>
+            <class name="Tests.Android.Sanity.Android_ASA_16904_IF_To_validate_Invest_functionality_Subscribe_HR">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="Yes" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16982_CashTransfer_FundOut_PortfolioToAccount">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16976_IF_To_validate_Invest_functionality_Subscribe_LR">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16849_InvestFunds_Verify_CancelAutoSubFunction">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16388_Verify_Dividend_List">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16301_CheckReinvist_Divident_Button">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+        </classes>
+    </test>
+    <test thread-count="5" name="SuperAppSet4_Dashboard_HomePage_Mpin_Total-5" enabled="true">
+        <classes>
+            <class name="Tests.Android.Sanity.Android_ASA_17098_Verify_DashBoard_Search">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_17148_Verify_Orders_Functionality_Home">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_17256_validate_MPIN_with_valid_credential">
+                <parameter name="loginname" value="None" />
+                <parameter name="password" value="None" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="Yes" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_17260_MPINFunction_with_valid_MPIN">
+                <parameter name="loginname" value="None" />
+                <parameter name="password" value="None" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="Yes" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_17591_MessageCenter_CheckNotificationTab">
+                <parameter name="loginname" value="TestAuto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+    <test thread-count="5" name="SuperAppSet5_Password_Change_Total-2" enabled="true">
+        <classes>
+          <!--  <class name="Tests.Android.Sanity.Android_ASA_16392_Change_Password">
+                <parameter name="loginname" value="TestAuto388" />
+                <parameter name="password" value="Target@1230" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="Yes" />
+            </class>-->
+            <class name="Tests.Android.Sanity.Android_ASA_17266_LoginFunctionality_Validate_forget_password_with_valid_National_ID_Iqama_No_And_invalid_mobile_number">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+                <parameter name="nationalid" value="123123123" />
+                <parameter name="mobileNumber" value="1231231236" />
+            </class>
+        </classes>
+    </test>
+    <test thread-count="5" name="SuperAppSet6_Settings_Related_Total-5" enabled="true">
+        <classes>
+            <class name="Tests.Android.Sanity.Android_ASA_17570_Functionality_of_Profile_Settings">
+                <parameter name="loginname" value="Testauto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="Yes" />
+            </class>
+            <class name="Tests.Android.Sanity.Android_ASA_16379_Edit_Personal_Info">
+                <parameter name="loginname" value="Testauto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>
+          <!--  <class name="Tests.Android.Sanity.Android_ASA_16399_Setting_Change_FontSize">
+                <parameter name="loginname" value="Testauto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android" />
+                <parameter name="newLogin" value="No" />
+            </class>-->
+            <class name="Tests.Android.Sanity.Android_ASA_16402_Save_Prefered_Portfolio">
+                <parameter name="loginname" value="Testauto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <!--<class name="Tests.Android.Sanity.Android_ASA_17595_SuperApp_LiteMode">
+                <parameter name="loginname" value="Testauto529" />
+                <parameter name="password" value="Target@123" />
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>-->
+        </classes>
+    </test>
+
+    <!--</test>
+    <class name="Tests.Android.Android_ASA_16394_LocalBrokerageFinancingTests">
+        <parameter name="loginname" value="super203"/>
+        <parameter name="password" value="Aa123123"/>
+        <parameter name="executionDevie" value="Android"/>
+        <parameter name="newLogin" value="Yes"/>
+    </class>
+
+    <class name="Tests.Android.Android_ASA_17094_MokafaPoints">
+        <parameter name="loginname" value="autom04"/>
+        <parameter name="password" value="Asd123"/>
+        <parameter name="executionDevie" value="Android"/>
+        <parameter name="newLogin" value="No"/>
+    </class>
+    <class name="Tests.Android.Android_ASA_17145_IB_Sell_MarketOrder">
+        <parameter name="loginname" value="autom04"/>
+        <parameter name="password" value="Asd123"/>
+        <parameter name="executionDevie" value="Android"/>
+        <parameter name="newLogin" value="No"/>
+    </class>
+    <class
+         name="Tests.Android.Android_ASA_16852_IF_Sell_Full">
+        <parameter name="loginname" value="autom04"/>
+        <parameter name="password" value="Asd123"/>
+        <parameter name="executionDevie" value="Android"/>
+        <parameter name="newLogin" value="Yes"/>
+        </class>
+
+        <class name="Tests.Android.Android_ASA_16884_IF_Sell_Partial">
+        <parameter name="loginname" value="autom04"/>
+        <parameter name="password" value="Asd123"/>
+        <parameter name="executionDevie" value="Android"/>
+        <parameter name="newLogin" value="No"/>
+    </class>
+    <class name="Tests.Android.Android_ASA_16979_InvestFunds_Verify_SwitchFund">
+        <parameter name="loginname" value="autom04"/>
+        <parameter name="password" value="Asd123"/>
+        <parameter name="executionDevie" value="Android"/>
+        <parameter name="newLogin" value="No"/>
+    </class>
+    <class name="Tests.Android.Android_ASA_17146_IB_Sell_LimitOrder">
+        <parameter name="loginname" value="autom04"/>
+        <parameter name="password" value="Asd123"/>
+        <parameter name="executionDevie" value="Android"/>
+        <parameter name="newLogin" value="No"/>
+    </class>
+    <class name="Tests.Android.Android_ASA_16424_Ehsan_Quick_Donation">
+        <parameter name="loginname" value="bestauto01"/>
+        <parameter name="password" value="Ac123123"/>
+        <parameter name="executionDevie" value="Android"/>
+        <parameter name="newLogin" value="Yes"/>
+    </class>
+    <class name="Tests.Android.Android_ASA_16406_InternationalTradeFunctionalityUnderDiscover">
+        <parameter name="loginname" value="autom04"/>
+        <parameter name="password" value="Asd123"/>
+        <parameter name="executionDevie" value="Android"/>
+        <parameter name="newLogin" value="No"/>
+    </class>
+</classes>
+</test>-->
+
+    <test thread-count="5" name="Sp23TestCases" enabled="true">
+    <classes>
+        <class name="Tests.Android.Sanity.Android_ASA_29103_Verify_Order_Details">
+            <parameter name="loginname" value="Testauto529" />
+            <parameter name="password" value="Target@123" />
+            <parameter name="executionDevie" value="Android"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+        <class name="Tests.Android.Sanity.Android_ASA_29102_Verify_Order_Icon_display">
+            <parameter name="loginname" value="Testauto529" />
+            <parameter name="password" value="Target@123" />
+            <parameter name="executionDevie" value="Android"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.Android.Sanity.Android_ASA_29101_Portofolio_Navigation">
+            <parameter name="loginname" value="Testauto529" />
+            <parameter name="password" value="Target@123" />
+            <parameter name="executionDevie" value="Android"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.Android.Sanity.Android_ASA_29099_Verify_Max_Limit_Stocks_WatchList">
+            <parameter name="loginname" value="Testauto529" />
+            <parameter name="password" value="Target@123" />
+            <parameter name="executionDevie" value="Android"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.Android.Sanity.Android_ASA_29098_Verify_No_WatchList_Details">
+            <parameter name="loginname" value="Testauto529" />
+            <parameter name="password" value="Target@123" />
+            <parameter name="executionDevie" value="Android"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.Android.Sanity.Android_ASA_29096_Verify_Edit_Stocks_WatchList">
+            <parameter name="loginname" value="Testauto529" />
+            <parameter name="password" value="Target@123" />
+            <parameter name="executionDevie" value="Android"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.Android.Sanity.Android_ASA_29095_Verify_Error_Renaming_Existing_WatchList">
+            <parameter name="loginname" value="Testauto529" />
+            <parameter name="password" value="Target@123" />
+            <parameter name="executionDevie" value="Android"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.Android.Sanity.Android_ASA_29094_29093_Verify_Error_Creating_Existing_WatchList">
+            <parameter name="loginname" value="Testauto529" />
+            <parameter name="password" value="Target@123" />
+            <parameter name="executionDevie" value="Android"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.Android.Sanity.Android_ASA_29092_Verify_First_Stock_Details__In_WatchList">
+            <parameter name="loginname" value="Testauto529" />
+            <parameter name="password" value="Target@123" />
+            <parameter name="executionDevie" value="Android"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.Android.Sanity.Android_ASA_29091_29090_Verify_First_Stock_Details__In_Saudi_WatchList">
+            <parameter name="loginname" value="Testauto529" />
+            <parameter name="password" value="Target@123" />
+            <parameter name="executionDevie" value="Android"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.Android.Sanity.Android_ASA_29086_validate_user_selection_must_saved">
+            <parameter name="loginname" value="Testauto529" />
+            <parameter name="password" value="Target@123" />
+            <parameter name="executionDevie" value="Android"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.Android.Sanity.Android_ASA_29085_validate_Always_On_Display">
+            <parameter name="loginname" value="Testauto529" />
+            <parameter name="password" value="Target@123" />
+            <parameter name="executionDevie" value="Android"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.Android.Sanity.Android_ASA_29081_DashBoard_IB_E2E_Functionality">
+            <parameter name="loginname" value="Testauto529" />
+            <parameter name="password" value="Target@123" />
+            <parameter name="executionDevie" value="Android"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.Android.Sanity.Android_ASA_29079_DashBoard_Saudi_E2E_Functionality">
+            <parameter name="loginname" value="Testauto529" />
+            <parameter name="password" value="Target@123" />
+            <parameter name="executionDevie" value="Android"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+        <class name="Tests.Android.Sanity.Android_ASA_29077_DashBoard_CrowdFund_E2E_Functionality">
+            <parameter name="loginname" value="Testauto529" />
+            <parameter name="password" value="Target@123" />
+            <parameter name="executionDevie" value="Android"/>
+            <parameter name="newLogin" value="No"/>
+        </class>
+
+
+    </classes>
+    </test>
+</suite>

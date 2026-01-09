@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="WEB_Regression_Pack_Stable">
+    <test thread-count="1" name="SupperWeb_SP1" enabled="false">
+    <classes>
+
+    <class name="Tests.Web.ASW_314_loginWithInValidUserName">
+        <parameter name="loginname" value="None"/>
+        <parameter name="password" value="None"/>
+        <parameter name="executionDevie" value="Web"/>
+        <parameter name="newLogin" value="Yes"/>
+    </class>
+
+
+        <class name="Tests.Web.ASW_467_ForgotUsernameCheckTheValidationForRegisteredMobileNumberOnForgotUsernameScreen">
+            <parameter name="loginname" value="None"/>
+            <parameter name="password" value="None"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+
+        <class name="Tests.Web.ASW_377_LiquidatePortfolioToVerifyWhenUserClickOnYesLiqidateButtonAfterSelectingHoldings">
+            <parameter name="loginname" value="super512"/>
+            <parameter name="password" value="Ab123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+        <class name="Tests.Web.ASW_370_LiquidatePortfolioToVerifyWhenUserClickOnYesLiquidateEntirePortfolio">
+            <parameter name="loginname" value="super512"/>
+            <parameter name="password" value="Ab123123"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="yes"/>
+        </class>
+    </classes>
+    </test>
+    <test thread-count="1" name="SupperWeb_SP2_Tr0ade" enabled="true">
+        <classes>
+<!--            <class name="Tests.Web.ASW_698_ToVerifyUserCanPlaceSukukOrderWithQuantity">-->
+<!--                <parameter name="loginname" value="super512"/>-->
+<!--                <parameter name="password" value="Ab123123"/>-->
+<!--                <parameter name="executionDevie" value="Web"/>-->
+<!--                <parameter name="newLogin" value="No"/>-->
+<!--            </class>-->
+            <class name="Tests.Web.ASW_1215_ValidateBuyLimitOrder">
+                <parameter name="loginname" value="super512"/>
+                <parameter name="password" value="Ab123123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_1216_ValidateSellLimitOrder">
+                <parameter name="loginname" value="super512"/>
+                <parameter name="password" value="Ab123123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_1218_ValidateSellMarketOrder">
+                <parameter name="loginname" value="super512"/>
+                <parameter name="password" value="Ab123123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_1220_ValidateBuyMarketOrder">
+                <parameter name="loginname" value="super512"/>
+                <parameter name="password" value="Ab123123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_865_CheckOrderTypeOrderSideBuyAndSell">
+                <parameter name="loginname" value="super512"/>
+                <parameter name="password" value="Ab123123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_896_PlaceSellOrderWithAllValidityType">
+                <parameter name="loginname" value="super512"/>
+                <parameter name="password" value="Ab123123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+    <test name="SP3_ASW_67" enabled="false">
+        <classes>
+            <class name="Tests.Web.ASW_613_StopLossEndToEndProcess">
+                <parameter name="loginname" value="super512"/>
+                <parameter name="password" value="Ab123123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_617_TakeProfitEndToEndProcess">
+                <parameter name="loginname" value="super512"/>
+                <parameter name="password" value="Ab123123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+
+    <test name="SP3_ASW_42" enabled="false">
+        <classes>
+            <class name="Tests.Web.ASW_899_900_Shariaa_compliant">
+                <parameter name="loginname" value="super512"/>
+                <parameter name="password" value="Ab123123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_902_927_NonShariaaSell">
+                <parameter name="loginname" value="super512"/>
+                <parameter name="password" value="Ab123123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+
+</suite>

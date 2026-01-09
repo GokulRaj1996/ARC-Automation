@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="WEB_Regression_Pack_SP4">
+
+    <test thread-count="1" name="SupperWeb_SP4Test" enabled="false">
+    <classes>
+        <!--<class name="Tests.Web.ASW_3601_ASW_3489_VerifyAddBasketOrder">
+            <parameter name="loginname" value="superapp4"/>
+            <parameter name="password" value="Qwe123456"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>
+        <class name="Tests.Web.ASW_3601_ASW_1051_1049_1054_1057_1050_1060_ToVerifyDetailsThatUserCanUpdate">
+            <parameter name="loginname" value="superapp4"/>
+            <parameter name="password" value="Qwe123456"/>
+            <parameter name="executionDevie" value="Web"/>
+            <parameter name="newLogin" value="Yes"/>
+        </class>-->
+
+
+    </classes>
+    </test>
+
+    <test thread-count="1" name="SupperWeb_SP4" enabled="true">
+        <classes>
+            <class name="Tests.Web.ASW_3601_ASW_1588_1593_1594_1616_1617_OrdersVerifyInvestmentFunds">
+                <parameter name="loginname" value="autoo031"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_1702_EditOrder">
+                <parameter name="loginname" value="autoo031"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Web.ASW_3601_ASW_1486_VerifyThatCustomerCanViewOrderCardDetails">
+                <parameter name="loginname" value="autoo031"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_1507_checkCustomerCanViewOrderDetailsInSection">
+                <parameter name="loginname" value="autoo031"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_1686_CheckWhetherUserIsAbleToEditBasketForBuyAndSellOrderPlaced">
+                <parameter name="loginname" value="autoo031"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_1488_VerifyThatCustomerCanViewOrderCardDetailsForStopLossOrTakeProfitOrders">
+                <parameter name="loginname" value="autoo031"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_1724_1725_1693_1638_3490_3488_checkCustomerCanViewAllHisCreatedBaskets">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_3496_NavigateToProfileIcon">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_3524_3533_PortfolioPreferences">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_3502_EditEmailAddress">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_3530_ChangePassword">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_3489_VerifyAddBasketOrder">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_1051_1049_1054_1057_1050_1060_ToVerifyDetailsThatUserCanUpdate">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_3489_VerifyAddBasketOrder">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_3601_ASW_1051_1049_1054_1057_1050_1060_ToVerifyDetailsThatUserCanUpdate">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+</suite>

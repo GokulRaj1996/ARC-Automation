@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<!--<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">-->
+
+<suite name="IOS_ROBO_Regression_FullPack">
+
+    <test thread-count="5" parallel="methods" name="LB Cases1">
+        <classes>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_5851_Validate_functionality_Invest_your_goal_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6521_CheckUIDesign_CashManagement">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6523_Investment_ValidatingChoosingPortfolioDropDown_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6257_Validate_functionality_Subscribe">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_5853_UIDesign_SideMenu_ActivatedRoboCustomer">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_5855_UIDesign_sideMenu_RegisteredRoboCustomer">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_5881_Validating_ReachingOTPScrenn_WithdrawProcess">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_5884_Investment_Verify_InvestmentAmountE2E_Scenario_ARC_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6025_Investment_display_MashorahScreen_InvestmentAmount_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6026_Investment_VerifyAmountField_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6028_Investment_InvalidAmountValidation_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6029_Investment_MinimumAmountValidation_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6030_Investment_MaximumAmountValidation_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6032_Investment_display_MashorahScreen_InvestmentAmount_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6034_Investment_VerifyAmountField_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6036_Investment_InvalidAmountValidation_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6037_Validate_select_source_cash_pop_up_investment_portfolio_side_menu">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra1231650423"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6038_Investment_MinimumAmountValidation_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6039_Investment_MaximumAmountValidation_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6040_Validate_functionality_Confirm_button_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6046_Investment_Verify_InvestmentAmountE2E_Scenario_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6047_Investment_Verify_InvestmentAmountE2E_Scenario_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6053_Investment_ValidatingChoosingPortfolioDropDown_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6125_Validating_ReachingOTPScrenn_WithdrawProcess">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6189_RoboAvailableCash_CheckUIDesign_CashManagement">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6198_ValidatingAIRajhiMashorahPortfolio_CashManagement">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6257_Validate_functionality_Subscribe">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6265_AddMashorahE2E">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6269_FunctionalityOfQuickNavigation_RegisteredCustomer">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6271_QuickActionButton_Options">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6491_Check_GoToMashorahButtonDisplay_NonRoboCustomer">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6504_SOurceOfCash_EndToEnd_Scenario_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6505_SOurceOfCash_EndToEnd_Scenario_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_5946_Confirm_Investment_EndToEnd_Scenario_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+           <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_5938_Verify_Confirmation_screen_Cash_SAR_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_5922_E2E_scenario_investment_process_SAR_market_portfolio_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_16148_Validate_HomeScreen_LongPressPortfolio_Functionality_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_16150_Delete_DraftPortfolio">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_16151_Edit_RiskPortfolio">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_16152_Creat_DraftPortfolio_RiskProfile">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+             <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6101_Verify_Confirmation_screen_Cash_SAR_side_menu">
+                    <parameter name="loginname" value="Robo09"/>
+                    <parameter name="password" value="Ra123123"/>
+                    <parameter name="executionDevie" value="IOS"/>
+                    <parameter name="newLogin" value="Yes"/>
+                </class>
+                <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6100_Confirm_screen_details_SourceCash_USD_side_menu">
+                    <parameter name="loginname" value="Robo09"/>
+                    <parameter name="password" value="Ra123123"/>
+                    <parameter name="executionDevie" value="IOS"/>
+                    <parameter name="newLogin" value="No"/>
+                </class>
+                <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6096_Confirm_screen_details_SourceCash_USD_SDK">
+                    <parameter name="loginname" value="Robo09"/>
+                    <parameter name="password" value="Ra123123"/>
+                    <parameter name="executionDevie" value="IOS"/>
+                    <parameter name="newLogin" value="No"/>
+                </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6097_Verify_Confirmation_screen_Cash_SAR_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6095_Confirm_Investment_EndToEnd_Scenario_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_6094_COnfirm_Investment_EndToEnd_Scenario_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_5993_Confirm_Investment_EndToEnd_Scenario_Discover">
+                 <parameter name="loginname" value="Robo09"/>
+                 <parameter name="password" value="Ra123123"/>
+                 <parameter name="executionDevie" value="IOS"/>
+                 <parameter name="newLogin" value="No"/>
+             </class>
+             <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_5991_E2E_scenario_investment_process_USD_Discover">
+                 <parameter name="loginname" value="Robo09"/>
+                 <parameter name="password" value="Ra123123"/>
+                 <parameter name="executionDevie" value="IOS"/>
+                 <parameter name="newLogin" value="No"/>
+             </class>
+             <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_5922_E2E_scenario_investment_process_SAR_market_portfolio_Discover">
+                 <parameter name="loginname" value="Robo09"/>
+                 <parameter name="password" value="Ra123123"/>
+                 <parameter name="executionDevie" value="IOS"/>
+                 <parameter name="newLogin" value="No"/>
+             </class>
+             <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_5975_E2E_scenario_investment_process_SAR_invest_now_Discover">
+                 <parameter name="loginname" value="Robo09"/>
+                 <parameter name="password" value="Ra123123"/>
+                 <parameter name="executionDevie" value="IOS"/>
+                 <parameter name="newLogin" value="No"/>
+             </class>
+             <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_16155_Validate_Home_screen_functionality">
+                 <parameter name="loginname" value="Robo09"/>
+                 <parameter name="password" value="Ra123123"/>
+                 <parameter name="executionDevie" value="IOS"/>
+                 <parameter name="newLogin" value="No"/>
+             </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_16156_ValidateDiscovery">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_16159_Login_Robo_SDK">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_16137_Validate_WithdrawProcess">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_16141_RealMoneyPortfolio_WithdrawProcess">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_16142_Validating_RealMoney_More_Functionality_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_16143_Validating_RealMoney_History_Functionality_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.IOS.ROBO.Regression.IOS_Robo_ASA_16144_Validating_RealMoney_Composition_Functionality_Discover">
+                <parameter name="loginname" value="Robo09"/>
+                <parameter name="password" value="Ra123123"/>
+                <parameter name="executionDevie" value="IOS"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+</suite> <!-- Suite -->

@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+    <test name="ARB1" preserve-order="true">
+        <classes>
+            <!--        Sanity Testcases ARB        -->
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_7227_ARB_Change_Mobile_number">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_7628_ARB_Change_To_The_Bank_MobileNo">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_7626_ARB_Continue_with_MobileNo_NotRegistered">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <!--            the query to make the users expired KYC should be running from UPM Team-->
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_7230_ARB_UpdateKYC">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <!--            Check that there is a data not used in OnBoarding_IDs.xlsx for this type of user-->
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6540_6548_ARB_NonSaudi_onboarding_E2E_Pending_Approval">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <!--            Check that there is a data not used in OnBoarding_IDs.xlsx for this type of user-->
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6538_6546_6558_6585_6564_6581_6574_ARBSaudi_onboarding_E2E_Pending_Approval">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+
+    <test name="ARB2">
+        <classes>
+
+            <!--            Regression Testcases ARB-->
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6678_ARB_CheckNIDExpiry_E2E">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6595_ARB_Saudi_ValidateCurrentOccupationIfSelectingOther">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6553_6573_ARB_Saudi_Onboarding_E2E_LowRiskInvestment_Pending_Approval">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6568_ARB_Saudi_ValidateGenericButtonFunctionality">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6603_ARBSaudi_E2EFlow_WithChange_MobileNumber_During_Onboarding">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_7979_ARB_NonSaudi__Onboarding_E2E_LowRiskInvestment_Pending_Approval">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_7996_ARB_Saudi_ValidateAddAnotherNationalityUSA">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_7991_ARB_Saudi_ValidateEditActionOnSummaryScr">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <!--Before running this testcase put an ARB User can create additional LB on it -->
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6586_ARB_LB_CreateAdditionalPortfolio">
+                <parameter name="loginname" value="autoo683"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Non-ARB">
+        <classes>
+
+            <!--Before running this testcase put an Non-ARB User can create additional LB on it -->
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6592_NonARB_LB_CreateAdditionalPortfolio">
+                <parameter name="loginname" value="thabet057"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <!--                     Sanity Testcases           -->
+            <!--      Check that there is a data not used in OnBoarding_IDs.xlsx for this type of user      -->
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6542_6550_6562_6588_6567_6583_6577_Non_ARB_Non_Saudi_onboarding_E2E_Pending_Approval">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <!--                      the query to make the users expired KYC should be running from UPM Team  -->
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_7232_NonARB_UpdateKYC">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <!--Before running this testcase put an Non-ARB User can create additional LB on it -->
+
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_8000_NonARB_NonSaudi_ValidateAddAnotherNationalityUSA">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6556_6580_Non_ARB_Non_Saudi_onboarding_E2E_LowRiskInvestment_Pending_Approval">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_7995_NonARB_NonSaudi_ValidateEditActionOnSummaryScr">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6598_NonARB_NonSaudi_ValidateCurrentOccupationIfSelectingOther">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6572_NonARB_NonSaudi_ValidateGenericButtonFunctionality">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6681_NonARB_CheckNIDExpiry_E2E">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+    <test name="MinorsOnboarding">
+        <classes>
+            <!--      Check that there is a data not used in OnBoarding_IDs.xlsx for this type of user      -->
+
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6544_ARB_Saudi_Minor_Onboarding_End_to_End_flow">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Family Onboarding">
+        <classes>
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_ARCD_19854_19928_ARB_GetFamilyMembersList_MinorOnBoarding">
+                <parameter name="loginname" value="none"/>
+                <parameter name="password" value="none"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_ARCD_19777_CheckFamilyMemeberDetails">
+                <parameter name="loginname" value="auto094"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_ARCD_19936_NonARB_CheckMinorOnBoarding">
+                <parameter name="loginname" value="auto93"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_ARCD_19959_CheckGuardianCanotPerformAnyAction">
+                <parameter name="loginname" value="family127"/>
+                <parameter name="password" value="Aa123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+        </classes>
+    </test>
+
+</suite>

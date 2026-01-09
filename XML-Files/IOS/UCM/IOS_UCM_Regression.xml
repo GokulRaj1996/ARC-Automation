@@ -1,0 +1,532 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test thread-count="5" name="UCM-Set1">
+		<classes>					
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7104_DeleteBlockedAccount" >
+				<parameter name="loginname" value="TestUCM37" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6710_CopyIBAN" >
+				<parameter name="loginname" value="TestUCM37" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6707_EditAccount" >
+				<parameter name="loginname" value="TestUCM37" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>	
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6709_DeleteAccount" >
+				<parameter name="loginname" value="TestUCM37" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6705_AddARBAccount" >
+				<parameter name="loginname" value="TestUCM37" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6740_AddARBAccount_InvalidIBAN" >
+				<parameter name="loginname" value="TestUCM37" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6730_AddARBAccount_NegativeSecnario" >
+				<parameter name="loginname" value="TestUCM37" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6741_AddNonARBAccount" >
+				<parameter name="loginname" value="TestUCM37" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>			
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6723_DeleteCard_Mada" >
+				<parameter name="loginname" value="TestUCM37" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6723_DeleteCard_Master" >
+				<parameter name="loginname" value="TestUCM37" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6723_DeleteCard_Visa" >
+				<parameter name="loginname" value="TestUCM37" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6716_AddCard_Visa" >
+				<parameter name="loginname" value="TestUCM37" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6719_AddCard_Master" >
+				<parameter name="loginname" value="TestUCM37" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6720_AddCard_Mada" >
+				<parameter name="loginname" value="TestUCM37" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+		</classes>
+	</test>
+	<test thread-count="5" name="UCM-Set2">
+	<classes>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7032_InternalTransfer_LB_LB_PortfolioDashboard" >
+				<parameter name="loginname" value="Sharad003" />
+				<parameter name="password" value="Vj123123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6810_InternalTransfer_LB_LB" >
+				<parameter name="loginname" value="Sharad003" />
+				<parameter name="password" value="Vj123123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+	</classes>
+	</test>
+	<test thread-count="5" name="UCM-Set3">
+	<classes>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6734_Withdraw_ARC_NonARB" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>			
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7089_WithdrawCash_AM_NonARB_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7092_WithdrawCash_AM_ARB_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7089_WithdrawCash_AM_NonARB_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7092_WithdrawCash_AM_ARB_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7085_WithdrawCash_LB_ARB_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7086_WithdrawCash_LB_NonARB_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7052_AddCash_MasterCard_LB_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7044_InternalTransfer_IB_ARC_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>			
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7048_InternalTransfer_IB_LB_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7049_InternalTransfer_IB_IB_SAR_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7045_InternalTransfer_IB_AM_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>	
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7022_InternalTransfer_LB_IB_QAR_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7025_InternalTransfer_LB_IB_KWD_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7029_InternalTransfer_LB_ARC_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7031_InternalTransfer_LB_AM_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>			
+			
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7021_InternalTransfer_LB_IB_SAR_PortfolioDashboard" >
+			<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7034_InternalTransfer_AM_ARC_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7037_InternalTransfer_AM_IB_GBP_PortfolioDashboard" >
+			<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7038_InternalTransfer_AM_IB_AED_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7041_InternalTransfer_AM_LB_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6929_InternalTransfer_IB_IB" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6915_InternalTransfer_AM_IB_KWD" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6914_InternalTransfer_AM_IB_SAR" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6911_InternalTransfer_AM_IB_QAR" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6883_InternalTransfer_LB_IB_GBP" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6887_InternalTransfer_LB_IB_AED" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6889_InternalTransfer_LB_IB_BHD" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6892_InternalTransfer_LB_IB_KWD" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6790_AddCash_Visa_IB_SAR" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6793_AddCash_Visa_IB_USD" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>	
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6797_AddCash_Visa_IB_AED" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>	
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6799_AddCash_Visa_IB_KWD" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>	
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6802_AddCash_Visa_IB_BHD" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6813_InternalTransfer_ARC_IB_EUR" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6817_InternalTransfer_ARC_IB_USD" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6820_InternalTransfer_ARC_IB_AED" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6821_InternalTransfer_ARC_IB_KWD" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6824_InternalTransfer_ARC_IB_BHD" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6816_InternalTransfer_ARC_IB_SAR" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>			
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6788_AddCash_Mada_AM" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6775_AddCash_Master_LB" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6768_AddCash_Mada_ARC" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6763_AddCash_Visa_ARC" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6760_AddCash_MasterCard_ARC" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6755_AddCash_ARB_IB" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6753_AddCash_ARB_ARC" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+				<class name="Tests.Regression.UCM.IOS.IOS_UCM_6926_InternalTransfer_IB_LB" >
+					<parameter name="loginname" value="TestUCM14" />
+					<parameter name="password" value="Target@123" />
+					<parameter name="executionDevie" value="IOS" />
+					<parameter name="newLogin" value="No" />
+				</class>
+				<class name="Tests.Regression.UCM.IOS.IOS_UCM_6923_InternalTransfer_IB_AM" >
+					<parameter name="loginname" value="TestUCM14" />
+					<parameter name="password" value="Target@123" />
+					<parameter name="executionDevie" value="IOS" />
+					<parameter name="newLogin" value="No" />
+				</class>
+				<class name="Tests.Regression.UCM.IOS.IOS_UCM_6922_InternalTransfer_IB_ARC" >
+					<parameter name="loginname" value="TestUCM14" />
+					<parameter name="password" value="Target@123" />
+					<parameter name="executionDevie" value="IOS" />
+					<parameter name="newLogin" value="No" />
+				</class>
+				<class name="Tests.Regression.UCM.IOS.IOS_UCM_6920_InternalTransfer_AM_LB" >
+					<parameter name="loginname" value="Autom05" />
+					<parameter name="password" value="Target@123" />
+					<parameter name="executionDevie" value="IOS" />
+					<parameter name="newLogin" value="No" />
+				</class>
+				<class name="Tests.Regression.UCM.IOS.IOS_UCM_6895_InternalTransfer_AM_ARC" >
+					<parameter name="loginname" value="TestUCM14" />
+					<parameter name="password" value="Target@123" />
+					<parameter name="executionDevie" value="IOS" />
+					<parameter name="newLogin" value="No" />
+				</class>
+				<class name="Tests.Regression.UCM.IOS.IOS_UCM_6807_InternalTransfer_LB_ARC" >
+					<parameter name="loginname" value="TestUCM14" />
+					<parameter name="password" value="Target@123" />
+					<parameter name="executionDevie" value="IOS" />
+					<parameter name="newLogin" value="No" />
+				</class>			
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6812_InternalTransfer_LB_AM" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6803_InternalTransfer_ARC_LB" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6805_InternalTransfer_ARC_AM" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6750_Withdraw_AM_ARB" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6751_Withdraw_AM_NonARB" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6747_Withdraw_LB_NonARB" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6736_Withdraw_LB_ARB" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="Yes" />
+			</class>				
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_6731_Withdraw_ARC_ARB" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7054_AddCash_MadaCard_AM_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+			<class name="Tests.Regression.UCM.IOS.IOS_UCM_7056_AddCash_ARC_IB_PortfolioDashboard" >
+				<parameter name="loginname" value="TestUCM14" />
+				<parameter name="password" value="Target@123" />
+				<parameter name="executionDevie" value="IOS" />
+				<parameter name="newLogin" value="No" />
+			</class>
+		<!--Traders Mode Cash Transations-->
+
+		<class name="Tests.Regression.UCM.IOS.IOS_UCM_ARCD_37920_Withdraw_ARC_to_LB" >
+			<parameter name="loginname" value="auto94"/>
+			<parameter name="password" value="Target@123"/>
+			<parameter name="executionDevie" value="IOS"/>
+			<parameter name="newLogin" value="Yes"/>
+		</class>
+		<class name="Tests.Regression.UCM.IOS.IOS_UCM_ARCD_37924_Withdraw_SM_to_ARC" >
+			<parameter name="loginname" value="auto94"/>
+			<parameter name="password" value="Target@123"/>
+			<parameter name="executionDevie" value="IOS"/>
+			<parameter name="newLogin" value="No"/>
+		</class>
+		<class name="Tests.Regression.UCM.IOS.IOS_UCM_ARCD_37929_Withdraw_ARC_to_Non_ARB" >
+			<parameter name="loginname" value="auto94"/>
+			<parameter name="password" value="Target@123"/>
+			<parameter name="executionDevie" value="IOS"/>
+			<parameter name="newLogin" value="No"/>
+		</class>
+		<class name="Tests.Regression.UCM.IOS.IOS_UCM_ARCD_37932_Withdraw_ARC_to_ARB" >
+			<parameter name="loginname" value="auto94"/>
+			<parameter name="password" value="Target@123"/>
+			<parameter name="executionDevie" value="IOS"/>
+			<parameter name="newLogin" value="No"/>
+		</class>
+		<class name="Tests.Regression.UCM.IOS.IOS_UCM_ARCD_37936_Add_cash__ARB_to_ARC" >
+			<parameter name="loginname" value="auto94"/>
+			<parameter name="password" value="Target@123"/>
+			<parameter name="executionDevie" value="IOS"/>
+			<parameter name="newLogin" value="No"/>
+		</class>
+		<class name="Tests.Regression.UCM.IOS.IOS_UCM_ARCD_37939_Add_cash__Card_to_ARC" >
+			<parameter name="loginname" value="auto94"/>
+			<parameter name="password" value="Target@123"/>
+			<parameter name="executionDevie" value="IOS"/>
+			<parameter name="newLogin" value="No"/>
+		</class>
+
+	</classes>
+	</test>
+</suite>
+

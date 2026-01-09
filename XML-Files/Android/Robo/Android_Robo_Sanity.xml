@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+    <test thread-count="5" name="Robo_Test_Set1">
+
+        <classes>
+            <class name="Tests.Android.ROBO.Android_Robo_ASA_17866_VerifyAddMashorah_ARCQuickAction">
+                <parameter name="loginname" value="autom05"/>
+                <parameter name="password" value="Asd123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+    <test thread-count="5" name="Robo_Test_Set2">
+        <classes>
+            <class name="Tests.Android.ROBO.Android_Robo_ASAI_7540ValidateDiscovery">
+                <parameter name="loginname" value="TestAuto56"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+        </classes>
+    </test>
+    <test thread-count="5" name="Robo_Test_Set3">
+        <classes>
+            <class name="Tests.Android.ROBO.Android_Robo_ASA_7559_Validate_Virtual_Portfolio">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Cc123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Android.ROBO.Android_Robo_ASAI_7543CreatePortfolioRiskProfile">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Cc123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+
+    <test thread-count="5" name="Robo_Test_Set4">
+        <classes>
+            <class name="Tests.Android.ROBO.Android_Robo_ASA_17850_Investment_Amount_Discover">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Cc123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Android.ROBO.Android_Robo_ASA_17874_SourceOfCash_EndToEnd_Scenario_Discover">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Cc123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Android.ROBO.Android_Robo_ASA_17988_SourceOFCash_CardSource_AddNewCard">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Cc123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Android.ROBO.Android_Robo_ASA_17989_SourceOFCash_CardSource_AddNewCard_Discover">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Cc123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Android.ROBO.Android_Robo_ASA_17873_SourceOfCash_EndToEndScenario">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Cc123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Android.ROBO.Android_Robo_ASA_17867_Confirm_Investment_Details_SDK">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Cc123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Android.ROBO.Android_Robo_ASA_17864_Confirm_Investment_Details">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Cc123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Android.ROBO.Android_Robo_ASA_14376_Confirm_Investment_CreditCard_Details">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Cc123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Android.ROBO.Android_Robo_ASA_14359_Confirm_Investment_CreditCard_Details_Discover">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Cc123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+        </classes>
+    </test>
+    <test thread-count="5" name="Robo_Test_Set5">
+        <classes>
+            <class name="Tests.Android.ROBO.Android_Robo_ASA_17871_Investment_Withdraw_OTP">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Cc123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Android.ROBO.Android_Robo_ASAI_7541ValidateHomeScreen">
+                <parameter name="loginname" value="robo09"/>
+                <parameter name="password" value="Cc123123"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+        </classes>
+
+    </test>
+
+</suite>
+

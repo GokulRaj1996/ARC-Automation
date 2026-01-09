@@ -1,0 +1,13 @@
+{
+  "MaximumAmount_USD": "10000",
+  "MinimumAmount_USD": "100",
+  "MaximumAMount_SAR": "1500",
+  "MinimumAmount_SAR": "100",
+  "WithdrawlAmount": "1",
+  "LessThanMinimumAmount_USD": "10",
+  "GreaterThanMaximumAmount_USD": "10001",
+  "LessThanMaximumAmount": "9000",
+  "GreaterThanMinimumAmount": "1001",
+  "MinimumAmount": "200",
+  "MaximumAmount": "400"
+}

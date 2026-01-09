@@ -1,0 +1,23 @@
+{
+  "buyStock": "1120",
+  "buyPrice": "9",
+  "buyQty": "1",
+  "sellStock": "1010",
+  "sellPrice": "3",
+  "sellQty": "1",
+  "sukukSymbol": "5252",
+  "sukukQty": "1000",
+  "sukukPrice": "210",
+  "applePrice": "235",
+  "lcidPrice": "2.5",
+  "nonHolding": "1030",
+  "stopLossPrice": "2",
+  "invalidStopLoss": "200",
+  "conditionalBuyStock": "1120",
+  "conditionalValue": "4",
+  "editconditionalValue": "35",
+  "takeProfitPrice": "8",
+  "invalidTakeProfit": "300",
+  "sukukStopLoss": "1",
+  "sukukTakeProfit": "240"
+}

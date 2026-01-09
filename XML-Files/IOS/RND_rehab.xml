@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+    <test name="UPM_Regression_IOS" preserve-order="true">
+        <classes>
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_7227_ARB_Change_Mobile_number">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <!--            Check that there is a data not used in OnBoarding_IDs.xlsx for this type of user-->
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6540_6548_ARB_NonSaudi_onboarding_E2E_Pending_Approval">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <!--            Check that there is a data not used in OnBoarding_IDs.xlsx for this type of user-->
+            <class name="Tests.Android.UPM.UPMRegression.Android_UPM_6538_6546_6558_6585_6564_6581_6574_ARBSaudi_onboarding_E2E_Pending_Approval">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Android"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+
+        </classes>
+    </test>
+</suite>

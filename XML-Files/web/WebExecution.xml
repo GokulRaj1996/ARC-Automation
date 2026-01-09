@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="WEB_Regression_Pack">
+
+
+    <test thread-count="1" name="SupperWeb" enabled="true">
+
+
+        <classes>
+            <class name="Tests.Web.ASW_910_4573_SuperApp_Saudi_ConditionalOrderCreation">
+                <parameter name="loginname" value="autoo031"/>
+                <parameter name="password" value="Target@123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+    <!--        <class name="Tests.Web.ASW_533_Global_Portfolio_Landing_verify_links_are_clickable_first_section">
+                <parameter name="loginname" value="shesh001"/>
+                <parameter name="password" value="Nn123123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_531_SuperApp_Web_CreateNewPortfoliosSaudi">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_461_SuperApp_Web_ValidatePortfoliosPage">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_459_ASW_553_SuperApp_Web_ValidatePortfoliosPage">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_556_SuperApp_Web_ValidateNoWatchListFromPortfolios">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_531_SuperApp_Web_CreateNewPortfoliosSaudi">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_394_397_401_SuperApp_Web_ValidateReanmePortFoliosFunctinalityWithError">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Web.ASW_509_632_SuperApp_Web_CreateNewPortfoliosSaudInvestFunds">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_560_SuperApp_Web_ValidateAddToWatchListFromPortfolios">
+                <parameter name="loginname" value="shesh001"/>
+                <parameter name="password" value="Nn123123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_314_loginWithInValidUserName">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_317_503_SuperWeb_priceServiceSubscriptionExpired">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class
+                    name="Tests.Web.ASW_415_418_465_SuperApp_Web_ValidateTermsAndCondition">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class
+                    name="Tests.Web.ASW_425_430_469_SuperApp_Web_ValidatePrivacyPolicy">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class
+                    name="Tests.Web.ASW_437_438_470_SuperApp_Web_ValidateOverviewSecurityLink">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.WebLogintestSample">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_533_Global_Portfolio_Landing_verify_links_are_clickable_first_section">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+
+            <class name="Tests.Web.ASW_546_Global_Portfolio_Landing_Screen_Check_Details_2nd_section">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_533_Global_Portfolio_Landing_verify_links_are_clickable_first_section">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_550_Global_Portfolio_Landing_Screen_Check_info_below_asset_allocation_Bar_Saudi_Market">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_554_Global_Portfolio_Landing_Screen_Check_info_below_asset_allocation_Bar_investment_funds">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_557_Global_Portfolio_Landing_Screen_Check_info_below_asset_allocation_Bar_international_market">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_558_Global_Portfolio_Landing_Screen_Check_info_below_asset_allocation_Bar_mashura">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_561_Global_Portfolio_Landing_Screen_Check_details_asset_allocation_Bar">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class
+                    name="Tests.Web.ASW_415_418_465_SuperApp_Web_ValidateTermsAndCondition">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class
+                    name="Tests.Web.ASW_425_430_469_SuperApp_Web_ValidatePrivacyPolicy">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class
+                    name="Tests.Web.ASW_437_438_470_SuperApp_Web_ValidateOverviewSecurityLink">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.WebLogintestSample">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+
+            <class name="Tests.Web.ASW_499_validateNationalIdIqamaNumber">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_513_validateMobileNumber">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_544_CheckToClickOnProceedWithInvalidNINOrInvalidMobileNumber">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_548_CheckToProceedToSetNewPasswordWithInvalidOtp">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_466_ForgotUsernameCheckTheValidationForNationalIdIqamaNumberOnForgotUsernameScreen">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_467_ForgotUsernameCheckTheValidationForRegisteredMobileNumberOnForgotUsernameScreen">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Web.ASW_398_SetUpMPINFromLoginAndSettingCheckValidationForMPIN">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_409_LanguageSelectionOnLoginScreenCheckTheAvailableLanguageReflectingOnLoginScreen">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Web.ASW_411_LanguageSelectionOnLoginScreenValidateChangeLanguageFunctionality">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_479_ForgotUsernameCheckTheValidationForValidNIDAndNonRegisteredMobileNumber">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_481_ForgotUsernameCheckTheValidationForValidNIDAndMobileNumberButNotExistNIN">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_444_SuperApp_Web_AllStockSorting">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Web.ASW_445_SuperApp_Web_AddAlertForStock">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_448_SuperApp_Web_TradableRightsForStock">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_449_SuperApp_Web_TradeActionForStock">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_426_429_431_SuperApp_Web_PortFolioNavigation">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="No"/>
+            </class>
+            <class name="Tests.Web.ASW_323_CheckValidationForFingerPrintNotActivatedAndMPINSetUp">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_520_LanguageSelectionOnLoginScreenValidateChangeLanguageReflectedEachScreenSuperWeb">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_564_validateSelectAndDeselectStocksHoldingFromAlreadyExistWatchlist">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_368_LiquidatePortfolioToVerifyWhetherUserIsAbleToSelectLiquidatePortfolioFromActionMenu">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Web.ASW_377_LiquidatePortfolioToVerifyWhenUserClickOnYesLiqidateButtonAfterSelectingHoldings">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_369_LiquidatePortfolioToVerifyWhetherConfirmationMessageAppearsAfterSelectLiquidatePortfolio">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_370_LiquidatePortfolioToVerifyWhenUserClickOnYesLiquidateEntirePortfolio">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_373_LiquidatePortfolioToVerifyWhenUserClickOnNoIWantToSelectHoldings">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_376_LiquidatePortfolioToVerifyOnceSelectionOfHoldingsHasBeenMadeWarningMessageShallAppear">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_378_LiquidatePortfolioToVerifyWhenUserClickOnCancelButtonAfterSelectingHoldings">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Web.ASW_381_LiquidatePortfolioToVerifyWhenUserClickOnBackToPortfolioButton">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Web.ASW_386_LiquidatePortfolioToVerifyUserTriesToLiquidateProfileWithoutHoldings">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+
+            <class name="Tests.Web.ASW_360_ToVerifyWhetherIPOServicesOptionIsDisplayedWithinMyHoldingsUnderLocalBrokerage">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_361_ToVerifyWhetherIPOServicesOptionIsClickable">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_363_ToVerifyWhetherIPOServicesOptionRedirectsToIPOServiceScreen">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_410_SuperApp_Web_IFAllHolding">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_384_LiquidatePortfolioToVerifyWhenUserClickOnViewOrders">
+                <parameter name="loginname" value="shesh001"/>
+                <parameter name="password" value="Nn123123"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_514_CheckPriceDelayedMessageIfUserNotSubscribed">
+                <parameter name="loginname" value="None"/>
+                <parameter name="password" value="None"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>
+            <class name="Tests.Web.ASW_182_4528_InvestmentFundsPortfoliosProductsDetails">
+                <parameter name="loginname" value="superapp4"/>
+                <parameter name="password" value="Qwe123456"/>
+                <parameter name="executionDevie" value="Web"/>
+                <parameter name="newLogin" value="Yes"/>
+            </class>-->
+        </classes>
+    </test>
+
+</suite>
